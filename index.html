@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2e1dbe3d08">
+<link rel="stylesheet" href="style.css?v=0e476add6d">
 <link rel="alternate" type="application/atom+xml" title="Matthew" href="feed.xml">
 <script type="importmap">
 {"imports": {
@@ -155,6 +155,16 @@
         </div>
       </div>
       <p class="small muted mono" id="cycle-idle" data-reveal></p>
+      <!-- La rediffusion : le dernier tournoi jugé, quand rien n'est en direct (data/vitrine.json → replay) -->
+      <div class="replay" id="replay" hidden>
+        <p class="label mono"><span class="rp-dot"></span> <span data-i18n="rp_label">Rediffusion</span> · <span id="rp-title"></span></p>
+        <div class="rp-ctl"><button id="rp-play" class="textbtn mono" type="button"></button>
+          <input id="rp-range" type="range" min="0" max="1000" value="0"></div>
+        <div class="mclock" id="rp-clock"></div>
+        <div class="lanes" id="rp-lanes"></div>
+        <p class="small muted" id="rp-note"></p>
+      </div>
+      <p class="small" id="last-verdict" hidden></p>
       <div class="timeline" id="timeline" hidden data-reveal>
         <p class="label mono" data-i18n="tl_title">Frise des nuits</p>
         <input id="tl-range" type="range" min="0" max="0" value="0" data-i18n-aria="tl_aria" aria-label="Choisir une nuit">
@@ -278,6 +288,6 @@
 </div>
 
 <noscript><p class="noscript">Cette page a besoin de JavaScript. · This page needs JavaScript.</p></noscript>
-<script type="module" src="app.js?v=31d64d718e"></script>
+<script type="module" src="app.js?v=a6bf2e506d"></script>
 </body>
 </html>

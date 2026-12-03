@@ -253,6 +253,14 @@ html[lang="en"] .cycle li.done .no::after { content: " — done"; }
 .lane svg { width: 100%; height: 64px; margin-top: 10px; overflow: visible; }
 .lane .tag { color: var(--signal); }
 .lane.off { opacity: .55; }
+/* La rediffusion : même matière, marquée comme telle (pas de vert « en direct » sur l'étiquette). */
+.replay { margin: 0 0 26px; pointer-events: auto; border-top: 1px solid var(--line); padding-top: 16px; }
+.replay .label { color: var(--silver); }
+.rp-dot { display: inline-block; width: 7px; height: 7px; border: 1px solid var(--silver); border-radius: 50%; }
+.rp-ctl { display: flex; gap: 14px; align-items: center; margin: 10px 0 4px; }
+.rp-ctl input { flex: 1; accent-color: var(--bone); }
+.lane .verdict { margin: 10px 0 0; color: var(--bone); letter-spacing: .08em; }
+.lane .verdict.win { color: var(--signal); }
 .meter { height: 3px; background: var(--line); margin-top: 3px; position: relative; }
 .meter i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--silver); }
 .timeline { margin-top: 30px; border-top: 1px solid var(--line); padding-top: 16px; }

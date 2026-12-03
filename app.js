@@ -46,7 +46,7 @@ const I18N = {
     h_skills: "Tous ses savoir-faire", p_skills: "La barre : sa précision au dernier examen. Grisé : pas encore appris. Un clic ouvre la fiche.",
 
     c3_h: "Chaque nuit, il apprend.",
-    c3_p: "Pendant que tout le monde dort, il s'entraîne sur de nouveaux exemples. Une nuit suit toujours les mêmes six étapes ; elles s'allument ici quand une nuit est vraiment en cours.",
+    c3_p: "Pendant que tout le monde dort, il s'entraîne sur de nouveaux exemples. Une nuit suit toujours les mêmes étapes, de l'entraînement dans le cloud jusqu'au verdict ; elles s'allument ici quand une nuit est vraiment en cours.",
     live_now: "En direct", cycle_idle: "Aucune nuit en cours en ce moment.",
     tl_title: "Frise des nuits", tl_play: "Rejouer", tl_stop: "Arrêter", tl_aria: "Choisir une nuit",
     tl_sum: (n, total, s) => ` · ${n}/${total} savoir-faire${s != null ? ` · score ${s.toFixed(2)}` : ""}`,
@@ -101,7 +101,16 @@ const I18N = {
     next_off: "Entraînements en pause pour l'instant.",
     next_stale: (d) => `Cette page n'a pas été mise à jour depuis le ${d} : l'ordinateur de Matthew ne publie plus pour l'instant. Les chiffres ci-dessus datent de ce jour-là.`,
     ph_prep: "Préparation", "ph_entraînement": "Entraînement", ph_export: "Empaquetage", ph_import: "Installation",
-    ph_exam: "Examen", ph_duel: "Duel avec le champion",
+    ph_exam: "Examen", ph_duel: "Duel avec le champion", ph_attente: "En attente du juge",
+    lv_attente: (best, beat, when) => `Entraînement fini dans le cloud.${best ? ` Meilleure version : ${best}.` : ""}${beat ? ` ${beat}` : ""} L'ordinateur de Matthew fera passer l'examen et le duel ${when ? `à son prochain passage (${when})` : "à son prochain réveil"}.`,
+    at_beat: (x, c) => `Son erreur à l'évaluation (${x}) est sous celle du champion (${c}) : un vrai candidat.`,
+    at_nobeat: (x, c) => `Son erreur à l'évaluation (${x}) ne passe pas sous celle du champion (${c}) : le duel tranchera quand même.`,
+    verdict: (d, o, s) => `Dernier verdict, le ${d} : ${o}${s ? ` (score ${s})` : ""}.`,
+    rp_label: "Rediffusion", rp_title: (d, h) => `le tournoi du ${d} — ${h} d'entraînement en une minute`,
+    rp_play: "▶ Lecture", rp_pause: "❚❚ Pause", rp_again: "↺ Revoir", rp_aria: "Avancer dans la rediffusion",
+    rp_champion: (s) => `✓ Nouveau champion${s != null ? ` — examen ${s}` : ""}`,
+    rp_refusé: (s) => `✗ Refusé au duel${s != null ? ` — examen ${s}` : ""}`,
+    rp_note: "Rediffusion d'un vrai tournoi : chaque pas, chaque erreur et chaque évaluation sont ceux du journal de Kaggle, à leur seconde près ; seule la vitesse est accélérée. Le verdict vient du duel passé ensuite sur l'ordinateur de Matthew.",
     lv_prep: "Il relit ses nouveaux exemples et prépare la nuit.",
     lv_train: (a, b, l) => `Époque ${a} sur ${b}${l != null ? ` · erreur ${l}` : ""} — plus l'erreur baisse, mieux il apprend.`,
     lv_export: "Entraînement terminé : il se met en boîte pour pouvoir répondre.",
@@ -168,7 +177,7 @@ const I18N = {
     h_skills: "All its skills", p_skills: "The bar: accuracy at the last exam. Greyed out: not learned yet. Click for details.",
 
     c3_h: "Every night, it learns.",
-    c3_p: "While everyone sleeps, it trains on new examples. A night always follows the same six steps; they light up here when a night is really under way.",
+    c3_p: "While everyone sleeps, it trains on new examples. A night always follows the same steps, from training in the cloud to the verdict; they light up here when a night is really under way.",
     live_now: "Live", cycle_idle: "No night under way right now.",
     tl_title: "Night by night", tl_play: "Replay", tl_stop: "Stop", tl_aria: "Pick a night",
     tl_sum: (n, total, s) => ` · ${n}/${total} skills${s != null ? ` · score ${s.toFixed(2)}` : ""}`,
@@ -223,7 +232,16 @@ const I18N = {
     next_off: "Training is paused for now.",
     next_stale: (d) => `This page hasn't been updated since ${d}: Matthew's computer has stopped publishing for now. The figures above date from that day.`,
     ph_prep: "Getting ready", "ph_entraînement": "Training", ph_export: "Packaging", ph_import: "Installing",
-    ph_exam: "Exam", ph_duel: "Duel with the champion",
+    ph_exam: "Exam", ph_duel: "Duel with the champion", ph_attente: "Waiting for the judge",
+    lv_attente: (best, beat, when) => `Training is done in the cloud.${best ? ` Best version: ${best}.` : ""}${beat ? ` ${beat}` : ""} Matthew's computer will run the exam and the duel ${when ? `on its next pass (${when})` : "when it next wakes up"}.`,
+    at_beat: (x, c) => `Its evaluation loss (${x}) is below the champion's (${c}): a real contender.`,
+    at_nobeat: (x, c) => `Its evaluation loss (${x}) isn't below the champion's (${c}): the duel decides anyway.`,
+    verdict: (d, o, s) => `Latest verdict, ${d}: ${o}${s ? ` (score ${s})` : ""}.`,
+    rp_label: "Replay", rp_title: (d, h) => `the ${d} tournament — ${h} of training in one minute`,
+    rp_play: "▶ Play", rp_pause: "❚❚ Pause", rp_again: "↺ Watch again", rp_aria: "Move through the replay",
+    rp_champion: (s) => `✓ New champion${s != null ? ` — exam ${s}` : ""}`,
+    rp_refusé: (s) => `✗ Lost the duel${s != null ? ` — exam ${s}` : ""}`,
+    rp_note: "Replay of a real tournament: every step, loss and evaluation comes from the Kaggle log, to the second; only the speed is changed. The verdict comes from the duel run afterwards on Matthew's computer.",
     lv_prep: "Reading its new examples and getting the night ready.",
     lv_train: (a, b, l) => `Epoch ${a} of ${b}${l != null ? ` · loss ${l}` : ""} — the lower the loss, the better it learns.`,
     lv_export: "Training done: packing itself up so it can answer.",
@@ -422,6 +440,7 @@ async function main() {
   fillNights();
   fillChanges();
   fillLive();
+  fillReplay();
   fillNext();
   fillSpecs();
   watchData();
@@ -796,7 +815,7 @@ function spark(svg, values, w, h, color) {
     + pts.map((q) => `<circle cx="${q[0]}" cy="${q[1]}" r="3" fill="${color}"/>`).join("");
 }
 
-const PHASES = ["prep", "entraînement", "export", "import", "exam", "duel"];
+const PHASES = ["prep", "entraînement", "export", "attente", "import", "exam", "duel"];
 
 // Le cycle d'une nuit : les six vraies étapes ; seules celles d'une nuit en cours s'allument.
 function fillLive() {
@@ -807,6 +826,12 @@ function fillLive() {
   $("live-line").hidden = !L;
   $("livebox").hidden = !L;
   $("cycle-idle").textContent = L ? "" : T("cycle_idle");
+  // Hors direct : le dernier verdict rendu (cycles et history viennent des rapports du PC qui juge).
+  const lastC = (DATA.cycles || []).filter((c) => /champion|promu/.test(c.outcome || "")).at(-1);
+  const lastH = lastC && (DATA.history || []).filter((h) => h.date === lastC.date).at(-1);
+  $("last-verdict").hidden = !!L || !lastC;
+  if (lastC) $("last-verdict").textContent = T("verdict", new Date(lastC.date + "T12:00").toLocaleDateString(LOC, { day: "numeric", month: "long" }),
+    outcome(lastC.outcome), lastH && lastH.score && lastH.score.composite != null ? lastH.score.composite.toFixed(3) : null);
   $("brand-dot").classList.toggle("on", !!L);
   $("kick-dot").classList.toggle("on", !!L);
   if (SCENE) SCENE.setLive(!!L);
@@ -819,6 +844,17 @@ function fillLive() {
   if (L.phase === "entraînement") {
     frac = L.epochs ? Math.min(1, (L.epoch || 0) / L.epochs) : 0;
     text = T("lv_train", Math.min(Math.ceil(L.epoch || 0), L.epochs || 0), L.epochs || 0, last != null ? last.toFixed(3) : null);
+  } else if (L.phase === "attente") {
+    // Les résultats finaux des cartes : la meilleure perte d'évaluation contre celle du champion.
+    frac = 1;
+    const C = DATA.champion || {}, fin = (L.lanes || []).filter((l) => (l.eval || []).length);
+    const best = fin.sort((a, b) => Math.min(...a.eval) - Math.min(...b.eval))[0];
+    const bx = best ? Math.min(...best.eval) : null;
+    const same = C.eval_loss != null && (!C.eval_n || !L.eval_n || C.eval_n === L.eval_n);
+    const beat = best && same ? T(bx < C.eval_loss ? "at_beat" : "at_nobeat", bx.toFixed(3), C.eval_loss.toFixed(3)) : "";
+    const np = DATA.cloud && DATA.cloud.next_pull ? new Date(DATA.cloud.next_pull) : null;
+    const when = np && np > Date.now() ? np.toLocaleString(LOC, { weekday: "long", hour: "2-digit", minute: "2-digit" }) : "";
+    text = T("lv_attente", best ? best.label : "", beat, when);
   } else if (L.phase === "exam" || L.phase === "duel") {
     frac = L.total ? L.done / L.total : 0;
     text = T(L.phase === "exam" ? "lv_exam" : "lv_duel", L.done || 0, L.total || 0, L.right || 0);
@@ -871,6 +907,32 @@ function lossSvg(l, beat) {
   return `<svg viewBox="0 0 300 64" role="img" aria-label="${esc(T("mr_eval", n3(ev.at(-1))))}">${line}<polyline fill="none" stroke="#B6E3C5" stroke-width="1.4" points="${pts}"/>${dots}</svg>`;
 }
 
+// Une carte de couloir : le direct (machineRoom) et la rediffusion (replay) dessinent la même.
+function laneCard(l, { step, est = false, end = null, beat = null, verdict = "" }) {
+  const pct = l.steps ? Math.round((step / l.steps) * 100) : 0;
+  const c = l.card || {};
+  const meter = (x, max) => (x == null || !max ? "" : `<div class="meter"><i style="width:${Math.min(100, (x / max) * 100)}%"></i></div>`);
+  const card = l.card ? `
+    <b>${esc(T("mr_util"))}</b><span>${c.util != null ? Math.round(c.util) + " %" : "—"}${meter(c.util, 100)}</span>
+    <b>${esc(T("mr_mem"))}</b><span>${c.mem != null ? (c.mem / 1024).toFixed(1) : "—"} / ${c.mem_total != null ? (c.mem_total / 1024).toFixed(0) : "—"} Go${meter(c.mem, c.mem_total)}</span>
+    <b>${esc(T("mr_temp"))}</b><span>${c.temp != null ? Math.round(c.temp) + " °C" : "—"}${c.power != null ? ` · ${Math.round(c.power)} W` : ""}</span>` : "";
+  return `<article class="lane ${["fini", "échec"].includes(l.state) && !verdict ? "off" : ""}">
+    <div class="hd mono"><span>${l.gpu != null ? esc(T("mr_gpu", l.gpu)) : "GPU"}${c.name ? " · " + esc(c.name) : ""}</span><span class="tag">${esc(T("mr_st_" + l.state))}</span></div>
+    <p class="nm">${esc(l.label)}</p>
+    <p class="rc">${esc((l.recipe || []).map(recipeWord).join(" · "))}</p>
+    <p class="st">${est ? `<span class="est" title="${esc(T("mr_est"))}">≈ ${step}</span>` : step}<small> / ${l.steps ?? "—"} ${esc(T("mr_steps"))} · ${pct} %</small></p>
+    <div class="bar"><i style="width:${pct}%"></i></div>
+    <div class="kv">
+      ${l.spi ? `<b>${esc(T("mr_speed"))}</b><span>${esc(T("mr_spi", l.spi))}</span>` : ""}
+      ${end ? `<b>${esc(T("mr_eta"))}</b><span>${hm(end)}</span>` : ""}
+      ${l.stopped ? `<b>!</b><span>${esc(T("mr_stopped"))}</span>` : ""}
+      ${card}
+    </div>
+    ${lossSvg(l, beat)}
+    ${verdict}
+  </article>`;
+}
+
 function machineRoom(L) {
   clearInterval(MR_TIMER);
   const box = $("mroom"), lanes = L && L.lanes;
@@ -885,28 +947,8 @@ function machineRoom(L) {
     const now = Date.now();
     $("lanes").innerHTML = lanes.map((l) => {
       const { step, est } = laneStep(l, at, now);
-      const pct = l.steps ? Math.round((step / l.steps) * 100) : 0;
       const end = at && l.eta_s != null && l.state === "entraînement" ? new Date(at + l.eta_s * 1000) : null;
-      const c = l.card || {};
-      const meter = (x, max) => (x == null || !max ? "" : `<div class="meter"><i style="width:${Math.min(100, (x / max) * 100)}%"></i></div>`);
-      const card = l.card ? `
-        <b>${esc(T("mr_util"))}</b><span>${c.util != null ? Math.round(c.util) + " %" : "—"}${meter(c.util, 100)}</span>
-        <b>${esc(T("mr_mem"))}</b><span>${c.mem != null ? (c.mem / 1024).toFixed(1) : "—"} / ${c.mem_total != null ? (c.mem_total / 1024).toFixed(0) : "—"} Go${meter(c.mem, c.mem_total)}</span>
-        <b>${esc(T("mr_temp"))}</b><span>${c.temp != null ? Math.round(c.temp) + " °C" : "—"}${c.power != null ? ` · ${Math.round(c.power)} W` : ""}</span>` : "";
-      return `<article class="lane ${["fini", "échec"].includes(l.state) ? "off" : ""}">
-        <div class="hd mono"><span>${l.gpu != null ? esc(T("mr_gpu", l.gpu)) : "GPU"}${c.name ? " · " + esc(c.name) : ""}</span><span class="tag">${esc(T("mr_st_" + l.state))}</span></div>
-        <p class="nm">${esc(l.label)}</p>
-        <p class="rc">${esc((l.recipe || []).map(recipeWord).join(" · "))}</p>
-        <p class="st">${est ? `<span class="est" title="${esc(T("mr_est"))}">≈ ${step}</span>` : step}<small> / ${l.steps ?? "—"} ${esc(T("mr_steps"))} · ${pct} %</small></p>
-        <div class="bar"><i style="width:${pct}%"></i></div>
-        <div class="kv">
-          ${l.spi ? `<b>${esc(T("mr_speed"))}</b><span>${esc(T("mr_spi", l.spi))}</span>` : ""}
-          ${end ? `<b>${esc(T("mr_eta"))}</b><span>${hm(end)}</span>` : ""}
-          ${l.stopped ? `<b>!</b><span>${esc(T("mr_stopped"))}</span>` : ""}
-          ${card}
-        </div>
-        ${lossSvg(l, beat)}
-      </article>`;
+      return laneCard(l, { step, est, end, beat });
     }).join("");
     // L'horloge : départ → visé → plafond, l'arrêt de l'entraînement, maintenant, la fin de chaque carte.
     const clock = $("mclock");
@@ -922,7 +964,7 @@ function machineRoom(L) {
         ${L.budget_s ? mk(t0 + L.budget_s * 1000, "", T("mr_budget", Math.round(L.budget_s / 360) / 10)) : ""}
         ${L.deadline ? mk(Date.parse(L.deadline), "stop", "") : ""}
         ${mk(t0 + H, "hard last", T("mr_hard", Math.round(L.hard_s / 360) / 10))}
-        ${mk(now, "now top", `${T("mr_now")} ${hm(new Date(now))}`)}${ends.join("")}`;
+        ${mk(now, `now top${x(now) > 88 ? " last" : x(now) < 8 ? " first" : ""}`, `${T("mr_now")} ${hm(new Date(now))}`)}${ends.join("")}`;
       const legend = [...run.map((l) => `${T("mr_end", l.gpu ?? 0)} ${hm(new Date(at + l.eta_s * 1000))}`),
         ...(L.deadline ? [`${T("mr_stop")} ${hm(new Date(L.deadline))}`] : []),
         `${T("mr_hard", Math.round(L.hard_s / 360) / 10)} ${hm(new Date(t0 + H))}`];
@@ -933,6 +975,82 @@ function machineRoom(L) {
   };
   draw();
   if (!OG) MR_TIMER = setInterval(() => { if (!document.hidden) draw(); }, 5000);
+}
+
+// ── La rediffusion : le dernier tournoi jugé, rejoué en une minute ───────────
+// data/vitrine.json → replay (kaggle_live.save_replay) : le journal horodaté de Kaggle, réduit à
+// des points (seconde, pas) et (seconde, erreur). Entre deux points, le pas est interpolé.
+const RP_SPAN_S = 60;
+let RP = { t: 0, playing: false, raf: 0, last: 0, started: false };
+const hdur = (s) => `${Math.floor(s / 3600)} h ${String(Math.round((s % 3600) / 60)).padStart(2, "0")}`;
+
+function rpAt(series, t) {
+  if (!series.length || t < series[0][0]) return { v: 0, spi: null };
+  for (let i = 1; i < series.length; i++) {
+    const [t1, s1] = series[i - 1], [t2, s2] = series[i];
+    if (t <= t2) return { v: Math.floor(s1 + ((s2 - s1) * (t - t1)) / Math.max(1, t2 - t1)), spi: s2 > s1 ? +((t2 - t1) / (s2 - s1)).toFixed(1) : null };
+  }
+  return { v: series.at(-1)[1], spi: null };
+}
+
+function rpDraw() {
+  const R = DATA.replay, t = RP.t;
+  $("rp-lanes").innerHTML = R.lanes.map((l) => {
+    const { v: step, spi } = rpAt(l.track || [], t);
+    const first = (l.track || [])[0];
+    const state = l.end != null && t >= l.end ? (l.ok === false ? "échec" : "fini")
+      : !first || t < first[0] ? "prep" : l.steps && step >= l.steps ? "export" : "entraînement";
+    const lane = { ...l, state, spi: state === "entraînement" ? spi : null,
+      losses: (l.losses || []).filter((p) => p[0] <= t).map((p) => p[1]),
+      eval: (l.eval || []).filter((p) => p[0] <= t).map((p) => p[1]) };
+    const verdict = l.verdict && l.end != null && t >= l.end
+      ? `<p class="verdict mono ${l.verdict === "champion" ? "win" : ""}">${esc(T("rp_" + l.verdict, l.score != null ? l.score.toFixed(3) : null))}</p>` : "";
+    return laneCard(lane, { step, verdict });
+  }).join("");
+  const D = Math.max(1, R.duration_s), x = (s) => Math.max(0, Math.min(100, (s / D) * 100));
+  const mk = (s, cls, txt) => `<div class="mk ${cls}" style="left:${x(s)}%"><span>${esc(txt)}</span></div>`;
+  $("rp-clock").innerHTML = `<div class="track"></div><div class="fill" style="width:${x(t)}%"></div>
+    ${mk(0, "first", "0 h")}${R.budget_s && R.budget_s < D ? mk(R.budget_s, "", T("mr_budget", Math.round(R.budget_s / 360) / 10)) : ""}
+    ${R.lanes.filter((l) => l.end != null).map((l) => mk(l.end, "eta", "")).join("")}
+    ${mk(D, "last", hdur(D))}${mk(t, `now top${x(t) > 88 ? " last" : x(t) < 8 ? " first" : ""}`, `+${hdur(t)}`)}`;
+  $("rp-range").value = Math.round((t / D) * 1000);
+  $("rp-play").textContent = T(RP.playing ? "rp_pause" : t >= D ? "rp_again" : "rp_play");
+}
+
+function rpTick(ts) {
+  const D = DATA.replay.duration_s;
+  if (RP.last) RP.t = Math.min(D, RP.t + ((ts - RP.last) / 1000) * (D / RP_SPAN_S));
+  RP.last = ts;
+  if (RP.t >= D) RP.playing = false;
+  rpDraw();
+  if (RP.playing) RP.raf = requestAnimationFrame(rpTick);
+}
+
+function rpPlay(on) {
+  cancelAnimationFrame(RP.raf);
+  if (on && RP.t >= DATA.replay.duration_s) RP.t = 0;
+  RP.playing = on; RP.last = 0;
+  if (on) RP.raf = requestAnimationFrame(rpTick); else rpDraw();
+}
+
+function fillReplay() {
+  const R = DATA.replay, box = $("replay");
+  box.hidden = !R || !(R.lanes || []).length || !!DATA.live;
+  if (box.hidden) { rpPlay(false); return; }
+  $("rp-title").textContent = T("rp_title", new Date(R.date + "T12:00").toLocaleDateString(LOC, { day: "numeric", month: "long" }), hdur(R.duration_s));
+  $("rp-note").textContent = T("rp_note");
+  $("rp-range").setAttribute("aria-label", T("rp_aria"));
+  $("rp-play").onclick = () => rpPlay(!RP.playing);
+  $("rp-range").oninput = (e) => { const v = +e.target.value; rpPlay(false); RP.t = (v / 1000) * R.duration_s; rpDraw(); };
+  if (OG) { RP.t = R.duration_s; rpDraw(); return; }
+  rpDraw();
+  // Se lance seule la première fois qu'elle apparaît (pas avec « réduire les animations »).
+  if (!RP.started && !REDUCED && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver((es) => {
+      if (es.some((e) => e.isIntersecting) && !RP.started) { RP.started = true; rpPlay(true); io.disconnect(); }
+    }, { threshold: 0.4 });
+    io.observe(box);
+  }
 }
 
 // ── La prochaine nuit : un vrai compte à rebours ─────────────────────────────
@@ -1018,7 +1136,7 @@ function watchData() {
           const champ = (DATA.champion || {}).since !== (fresh.champion || {}).since;
           const ended = DATA.live && !fresh.live;
           DATA = fresh;
-          fillHero(); fillStats(); fillCounters(); fillLive(); fillNext(); fillSpecs();
+          fillHero(); fillStats(); fillCounters(); fillLive(); fillReplay(); fillNext(); fillSpecs();
           fillCriteria(); fillDuel(); drawChart(); fillDeltas(); fillNights();
           if (champ) toast(T("toast_champ")); else if (ended) toast(T("toast_done"));
         }
