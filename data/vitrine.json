@@ -1,7 +1,7 @@
 {
  "schema": "matthew.vitrine/1",
  "name": "Matthew",
- "generated": "2026-12-03 12:40",
+ "generated": "2026-12-03 13:48",
  "champion": {
   "since": "2026-11-25",
   "base": "Qwen/Qwen3.5-4B",
@@ -12,7 +12,9 @@
    "irrelevance": 0.863,
    "valid": 1.0,
    "latency_p50": 5.736
-  }
+  },
+  "eval_loss": 0.1876,
+  "eval_n": 361
  },
  "coverage": {
   "tools_total": 55,
@@ -1883,6 +1885,11 @@
  ],
  "changes": [
   {
+   "date": "2026-12-03",
+   "title": "Vitrine : la salle des machines — un couloir par GPU, horloge du tournoi, ligne du champion",
+   "area": "IA"
+  },
+  {
    "date": "2026-11-27",
    "title": "Outils agenda et matthew : ne plantent plus sur une durée ou une action mal formée (trouvé par le banc de test",
    "area": "Système"
@@ -2276,17 +2283,9 @@
    "date": "2026-11-13",
    "title": "Micro du téléphone en Opus (10 fois moins de données), repli automatique en PCM",
    "area": "Interface"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "Android : mode hors ligne — Matthew injoignable, le téléphone répond quand même",
-   "area": "Interface"
   }
  ],
- "live": {
-  "phase": "prep",
-  "since": "2026-12-03 12:42"
- },
+ "live": null,
  "next": null,
  "counters": {
   "tokens": 9258040,

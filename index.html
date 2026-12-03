@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=46b3e50951">
+<link rel="stylesheet" href="style.css?v=2e1dbe3d08">
 <link rel="alternate" type="application/atom+xml" title="Matthew" href="feed.xml">
 <script type="importmap">
 {"imports": {
@@ -145,6 +145,13 @@
         <div class="bar"><i id="live-bar"></i></div>
         <p class="small" id="live-detail"></p>
         <svg id="live-loss" viewBox="0 0 300 50" role="img" hidden></svg>
+        <!-- La salle des machines : un couloir par carte, l'horloge du tournoi (live.lanes, live.t0…) -->
+        <div class="mroom" id="mroom" hidden>
+          <div class="mclock" id="mclock"></div>
+          <p class="mono muted mlegend" id="mclock-legend"></p>
+          <div class="lanes" id="lanes"></div>
+          <p class="small muted" id="mroom-note"></p>
+        </div>
       </div>
       <p class="small muted mono" id="cycle-idle" data-reveal></p>
       <div class="timeline" id="timeline" hidden data-reveal>
@@ -270,6 +277,6 @@
 </div>
 
 <noscript><p class="noscript">Cette page a besoin de JavaScript. · This page needs JavaScript.</p></noscript>
-<script type="module" src="app.js?v=83a6c2453a"></script>
+<script type="module" src="app.js?v=9b38130dd5"></script>
 </body>
 </html>

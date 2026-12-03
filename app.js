@@ -104,6 +104,16 @@ const I18N = {
     lv_prep: "Il relit ses nouveaux exemples et prépare la nuit.",
     lv_train: (a, b, l) => `Époque ${a} sur ${b}${l != null ? ` · erreur ${l}` : ""} — plus l'erreur baisse, mieux il apprend.`,
     lv_export: "Entraînement terminé : il se met en boîte pour pouvoir répondre.",
+    mr_gpu: (i) => `GPU ${i + 1}`, mr_steps: "pas", mr_eta: "fin estimée", mr_speed: "vitesse", mr_spi: (x) => `${x} s par pas`,
+    mr_est: "estimé depuis le dernier relevé", mr_measured: (t) => `relevé à ${t}`,
+    mr_beat: (x) => `champion ${x}`, mr_eval: (x) => `évaluation ${x}`,
+    mr_card: "carte", mr_util: "calcul", mr_mem: "mémoire", mr_temp: "temp.", mr_power: "conso",
+    mr_start: "départ", mr_budget: (h) => `visé ${h} h`, mr_hard: (h) => `plafond ${h} h`, mr_stop: "arrêt",
+    mr_now: "maintenant", mr_end: (i) => `fin GPU ${i + 1}`,
+    "mr_st_prep": "préparation", "mr_st_entraînement": "entraînement", "mr_st_export": "empaquetage",
+    "mr_st_fini": "fini", "mr_st_échec": "échec",
+    mr_stopped: "arrêté à l'heure limite",
+    mr_note: "Chiffres relevés dans le journal de Kaggle toutes les 5 à 10 minutes ; entre deux relevés, le pas avance à la vitesse mesurée (≈). La courbe : l'erreur d'entraînement ; la ligne pointillée : l'erreur du champion au même examen — un point vert sous la ligne, c'est un candidat qui fait mieux.",
     lv_import: "Le nouveau Matthew s'installe à côté de l'ancien.",
     lv_exam: (d, t, r) => `Examen du nouveau Matthew : ${d}/${t} questions, ${r} bonnes réponses.`,
     lv_duel: (d, t, r) => `L'ancien champion passe le même examen : ${d}/${t}, ${r} bonnes réponses.`,
@@ -215,6 +225,16 @@ const I18N = {
     lv_prep: "Reading its new examples and getting the night ready.",
     lv_train: (a, b, l) => `Epoch ${a} of ${b}${l != null ? ` · loss ${l}` : ""} — the lower the loss, the better it learns.`,
     lv_export: "Training done: packing itself up so it can answer.",
+    mr_gpu: (i) => `GPU ${i + 1}`, mr_steps: "steps", mr_eta: "estimated end", mr_speed: "speed", mr_spi: (x) => `${x} s per step`,
+    mr_est: "estimated since the last reading", mr_measured: (t) => `read at ${t}`,
+    mr_beat: (x) => `champion ${x}`, mr_eval: (x) => `evaluation ${x}`,
+    mr_card: "card", mr_util: "compute", mr_mem: "memory", mr_temp: "temp.", mr_power: "power",
+    mr_start: "start", mr_budget: (h) => `target ${h} h`, mr_hard: (h) => `ceiling ${h} h`, mr_stop: "stop",
+    mr_now: "now", mr_end: (i) => `GPU ${i + 1} ends`,
+    "mr_st_prep": "getting ready", "mr_st_entraînement": "training", "mr_st_export": "packaging",
+    "mr_st_fini": "done", "mr_st_échec": "failed",
+    mr_stopped: "stopped at the time limit",
+    mr_note: "Numbers read from the Kaggle log every 5 to 10 minutes; between readings the step moves at the measured speed (≈). The curve: training loss; the dashed line: the champion's loss on the same exam — a green dot below the line is a candidate doing better.",
     lv_import: "The new Matthew is installed next to the old one.",
     lv_exam: (d, t, r) => `The new Matthew's exam: ${d}/${t} questions, ${r} right.`,
     lv_duel: (d, t, r) => `The current champion takes the same exam: ${d}/${t}, ${r} right.`,
@@ -806,6 +826,7 @@ function fillLive() {
   }
   $("live-bar").style.width = Math.round(frac * 100) + "%";
   $("live-detail").textContent = text;
+  machineRoom(L);
   // La courbe d'erreur ne raconte que l'entraînement.
   const v = ["entraînement", "export"].includes(L.phase) ? L.losses || [] : [], svg = $("live-loss");
   svg.hidden = v.length < 2;
@@ -814,6 +835,102 @@ function fillLive() {
     const pts = v.map((x, i) => `${(i * 296) / (v.length - 1) + 2},${46 - ((x - lo) / span) * 42}`).join(" ");
     svg.innerHTML = `<polyline fill="none" stroke="#B6E3C5" stroke-width="1.5" points="${pts}"/>`;
   }
+}
+
+// ── La salle des machines : le tournoi Kaggle, une carte par couloir ─────────
+// Tout vient de data/vitrine.json → live (relevé du journal de Kaggle par le PC cerveau). Entre deux
+// relevés, seul le pas avance, à la vitesse mesurée, et il est marqué « ≈ » ; rien d'autre n'est inventé.
+let MR_TIMER = null;
+const hm = (d) => d.toLocaleTimeString(LOC, { hour: "2-digit", minute: "2-digit" });
+const n3 = (x) => (x == null ? "—" : Number(x).toFixed(3));
+
+// La recette arrive en mots français fixes (kaggle_live.recipe) : traduite ici pour la page anglaise.
+const recipeWord = (w) => (LANG !== "en" ? w : w
+  .replace("couches DeltaNet", "DeltaNet layers").replace(/(\d+) époques?/, (_, n) => `${n} epoch${n > 1 ? "s" : ""}`)
+  .replace("rang", "rank").replace("pas d'apprentissage", "learning rate").replace("contexte", "context")
+  .replace("graine", "seed"));
+
+function laneStep(l, at, now) {
+  if (l.state !== "entraînement" || !l.spi || !l.steps || !at) return { step: l.step || 0, est: false };
+  const s = Math.min(l.steps, (l.step || 0) + Math.max(0, (now - at) / 1000) / l.spi);
+  return { step: Math.floor(s), est: Math.floor(s) > (l.step || 0) };
+}
+
+function lossSvg(l, beat) {
+  const v = l.losses || [], ev = l.eval || [];
+  if (v.length < 2 && !ev.length) return "";
+  const all = [...v, ...ev, ...(beat != null ? [beat] : [])];
+  const lo = Math.min(...all) * 0.9, hi = Math.max(...all), span = hi - lo || 1;
+  const y = (x) => 60 - ((x - lo) / span) * 56;
+  const pts = v.map((x, i) => `${(i * 280) / Math.max(1, v.length - 1)},${y(x).toFixed(1)}`).join(" ");
+  const line = beat != null ? `<line x1="0" x2="300" y1="${y(beat)}" y2="${y(beat)}" stroke="#EAE8E2" stroke-opacity=".5" stroke-dasharray="3 4"/>
+    <text x="300" y="${y(beat) - 4}" fill="#B8B8B8" font-size="9" text-anchor="end" font-family="JetBrains Mono, monospace">${esc(T("mr_beat", n3(beat)))}</text>` : "";
+  const dots = ev.map((x, i) => `<circle cx="${290 - (ev.length - 1 - i) * 8}" cy="${y(x)}" r="3.5" fill="${beat != null && x < beat ? "#B6E3C5" : "#EAE8E2"}"><title>${esc(T("mr_eval", n3(x)))}</title></circle>`).join("");
+  return `<svg viewBox="0 0 300 64" role="img" aria-label="${esc(T("mr_eval", n3(ev.at(-1))))}">${line}<polyline fill="none" stroke="#B6E3C5" stroke-width="1.4" points="${pts}"/>${dots}</svg>`;
+}
+
+function machineRoom(L) {
+  clearInterval(MR_TIMER);
+  const box = $("mroom"), lanes = L && L.lanes;
+  box.hidden = !(lanes && lanes.length);
+  if (box.hidden) return;
+  // L'ancien bloc (une seule variante) laisse la place aux couloirs.
+  $("live-loss").hidden = true;
+  const C = DATA.champion || {};
+  const beat = C.eval_loss != null && (!C.eval_n || !L.eval_n || C.eval_n === L.eval_n) ? C.eval_loss : null;
+  const at = L.at ? Date.parse(L.at) : null, t0 = L.t0 ? Date.parse(L.t0) : null;
+  const draw = () => {
+    const now = Date.now();
+    $("lanes").innerHTML = lanes.map((l) => {
+      const { step, est } = laneStep(l, at, now);
+      const pct = l.steps ? Math.round((step / l.steps) * 100) : 0;
+      const end = at && l.eta_s != null && l.state === "entraînement" ? new Date(at + l.eta_s * 1000) : null;
+      const c = l.card || {};
+      const meter = (x, max) => (x == null || !max ? "" : `<div class="meter"><i style="width:${Math.min(100, (x / max) * 100)}%"></i></div>`);
+      const card = l.card ? `
+        <b>${esc(T("mr_util"))}</b><span>${c.util != null ? Math.round(c.util) + " %" : "—"}${meter(c.util, 100)}</span>
+        <b>${esc(T("mr_mem"))}</b><span>${c.mem != null ? (c.mem / 1024).toFixed(1) : "—"} / ${c.mem_total != null ? (c.mem_total / 1024).toFixed(0) : "—"} Go${meter(c.mem, c.mem_total)}</span>
+        <b>${esc(T("mr_temp"))}</b><span>${c.temp != null ? Math.round(c.temp) + " °C" : "—"}${c.power != null ? ` · ${Math.round(c.power)} W` : ""}</span>` : "";
+      return `<article class="lane ${["fini", "échec"].includes(l.state) ? "off" : ""}">
+        <div class="hd mono"><span>${l.gpu != null ? esc(T("mr_gpu", l.gpu)) : "GPU"}${c.name ? " · " + esc(c.name) : ""}</span><span class="tag">${esc(T("mr_st_" + l.state))}</span></div>
+        <p class="nm">${esc(l.label)}</p>
+        <p class="rc">${esc((l.recipe || []).map(recipeWord).join(" · "))}</p>
+        <p class="st">${est ? `<span class="est" title="${esc(T("mr_est"))}">≈ ${step}</span>` : step}<small> / ${l.steps ?? "—"} ${esc(T("mr_steps"))} · ${pct} %</small></p>
+        <div class="bar"><i style="width:${pct}%"></i></div>
+        <div class="kv">
+          ${l.spi ? `<b>${esc(T("mr_speed"))}</b><span>${esc(T("mr_spi", l.spi))}</span>` : ""}
+          ${end ? `<b>${esc(T("mr_eta"))}</b><span>${hm(end)}</span>` : ""}
+          ${l.stopped ? `<b>!</b><span>${esc(T("mr_stopped"))}</span>` : ""}
+          ${card}
+        </div>
+        ${lossSvg(l, beat)}
+      </article>`;
+    }).join("");
+    // L'horloge : départ → visé → plafond, l'arrêt de l'entraînement, maintenant, la fin de chaque carte.
+    const clock = $("mclock");
+    if (t0 && L.hard_s) {
+      const H = L.hard_s * 1000, x = (t) => Math.max(0, Math.min(100, ((t - t0) / H) * 100));
+      const mk = (t, cls, txt) => `<div class="mk ${cls}" style="left:${x(t)}%"><span>${esc(txt)}</span></div>`;
+      // Sur la frise : départ, visé, plafond, maintenant ; les fins estimées et l'arrêt en traits,
+      // détaillés dans la légende (sinon les étiquettes se chevauchent).
+      const run = lanes.filter((l) => at && l.eta_s != null && l.state === "entraînement");
+      const ends = run.map((l) => mk(at + l.eta_s * 1000, "eta", ""));
+      clock.innerHTML = `<div class="track"></div><div class="fill" style="width:${x(now)}%"></div>
+        ${mk(t0, "first", `${T("mr_start")} ${hm(new Date(t0))}`)}
+        ${L.budget_s ? mk(t0 + L.budget_s * 1000, "", T("mr_budget", Math.round(L.budget_s / 360) / 10)) : ""}
+        ${L.deadline ? mk(Date.parse(L.deadline), "stop", "") : ""}
+        ${mk(t0 + H, "hard last", T("mr_hard", Math.round(L.hard_s / 360) / 10))}
+        ${mk(now, "now top", `${T("mr_now")} ${hm(new Date(now))}`)}${ends.join("")}`;
+      const legend = [...run.map((l) => `${T("mr_end", l.gpu ?? 0)} ${hm(new Date(at + l.eta_s * 1000))}`),
+        ...(L.deadline ? [`${T("mr_stop")} ${hm(new Date(L.deadline))}`] : []),
+        `${T("mr_hard", Math.round(L.hard_s / 360) / 10)} ${hm(new Date(t0 + H))}`];
+      $("mclock-legend").textContent = legend.join(" · ");
+      clock.hidden = false;
+    } else clock.hidden = true;
+    $("mroom-note").textContent = (at ? T("mr_measured", hm(new Date(at))) + " · " : "") + T("mr_note");
+  };
+  draw();
+  if (!OG) MR_TIMER = setInterval(() => { if (!document.hidden) draw(); }, 5000);
 }
 
 // ── La prochaine nuit : un vrai compte à rebours ─────────────────────────────

@@ -225,6 +225,36 @@ html[lang="en"] .cycle li.done .no::after { content: " — done"; }
 .bar i { position: absolute; left: 0; top: -1px; height: 3px; width: 0; background: var(--signal); transition: width .8s ease; }
 .livebox p { margin: 10px 0 0; color: var(--silver); }
 #live-loss { width: 100%; height: 50px; margin-top: 8px; }
+/* La salle des machines : vrais relevés, l'estimé entre deux relevés est marqué « ≈ ». */
+.mroom { margin-top: 18px; }
+.mclock { position: relative; height: 46px; margin: 8px 0 22px; }
+.mclock .track { position: absolute; left: 0; right: 0; top: 20px; height: 1px; background: var(--line); }
+.mclock .fill { position: absolute; left: 0; top: 19px; height: 3px; background: var(--signal); transition: width 1s linear; }
+.mclock .mk { position: absolute; top: 12px; height: 17px; border-left: 1px solid var(--mineral); }
+.mclock .mk span { position: absolute; top: 20px; left: 0; transform: translateX(-50%); white-space: nowrap;
+  font: 400 10px var(--mono); letter-spacing: .08em; color: var(--mineral); }
+.mclock .mk.top span { top: -14px; }
+.mclock .mk.now { border-color: var(--signal); } .mclock .mk.now span { color: var(--signal); }
+.mclock .mk.hard { border-left-style: dashed; }
+.mclock .mk.eta { border-color: var(--bone); height: 9px; top: 16px; }
+.mclock .mk.stop { border-color: var(--bone); border-left-style: dotted; }
+.mclock .mk.first span { transform: none; } .mclock .mk.last span { transform: translateX(-100%); }
+.mlegend { margin: -10px 0 18px; letter-spacing: .08em; }
+.lanes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+.lane { border: 1px solid var(--line); padding: 14px 14px 10px; background: rgba(16, 16, 16, .55); }
+.lane .hd { display: flex; justify-content: space-between; gap: 8px; color: var(--silver); }
+.lane .nm { font: 400 22px/1.1 var(--serif); color: var(--bone); margin: 6px 0 2px; }
+.lane .rc { color: var(--mineral); font-size: 13px; margin: 0 0 10px; }
+.lane .st { font: 400 26px/1 var(--mono); color: var(--bone); font-variant-numeric: tabular-nums; }
+.lane .st small { font-size: 12px; color: var(--mineral); }
+.lane .st .est { color: var(--signal); }
+.lane .kv { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font: 400 12px/1.5 var(--mono); color: var(--silver); margin-top: 10px; }
+.lane .kv b { font-weight: 400; color: var(--mineral); }
+.lane svg { width: 100%; height: 64px; margin-top: 10px; overflow: visible; }
+.lane .tag { color: var(--signal); }
+.lane.off { opacity: .55; }
+.meter { height: 3px; background: var(--line); margin-top: 3px; position: relative; }
+.meter i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--silver); }
 .timeline { margin-top: 30px; border-top: 1px solid var(--line); padding-top: 16px; }
 #tl-range { width: 100%; margin: 6px 0 10px; accent-color: var(--bone); }
 .tl-foot { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; font-size: 14px; color: var(--silver); }
