@@ -1,7 +1,7 @@
 {
  "schema": "matthew.vitrine/1",
  "name": "Matthew",
- "generated": "2026-11-25 19:52",
+ "generated": "2026-12-03 12:40",
  "champion": {
   "since": "2026-11-25",
   "base": "Qwen/Qwen3.5-4B",
@@ -652,7 +652,7 @@
     "latency_p50": 5.58
    },
    "promoted": false,
-   "examples": 0,
+   "examples": 2318,
    "per_tool": {
     "briefing": 1.0,
     "browser_control": 1.0,
@@ -712,7 +712,7 @@
     "latency_p50": 5.596
    },
    "promoted": false,
-   "examples": 0,
+   "examples": 2466,
    "per_tool": {
     "agenda": 0.75,
     "briefing": 1.0,
@@ -775,7 +775,7 @@
     "latency_p50": 5.702
    },
    "promoted": false,
-   "examples": 0,
+   "examples": 2466,
    "per_tool": {
     "agenda": 0.75,
     "briefing": 1.0,
@@ -838,7 +838,7 @@
     "latency_p50": 5.702
    },
    "promoted": false,
-   "examples": 0,
+   "examples": 2466,
    "per_tool": {
     "agenda": 0.75,
     "briefing": 1.0,
@@ -901,7 +901,7 @@
     "latency_p50": 5.736
    },
    "promoted": true,
-   "examples": 0,
+   "examples": 2551,
    "per_tool": {
     "agenda": 0.75,
     "briefing": 1.0,
@@ -964,7 +964,7 @@
     "latency_p50": 4.417
    },
    "promoted": false,
-   "examples": 0,
+   "examples": 2551,
    "per_tool": {
     "agenda": 0.658,
     "briefing": 1.0,
@@ -1883,6 +1883,51 @@
  ],
  "changes": [
   {
+   "date": "2026-11-27",
+   "title": "Outils agenda et matthew : ne plantent plus sur une durée ou une action mal formée (trouvé par le banc de test",
+   "area": "Système"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Bus : le téléphone recevait « error » vide et répondait l'excuse — la cause part sous « cause », route journal",
+   "area": "Système"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Bus branché au téléphone : action phone:bus, la position prise au moment de la question",
+   "area": "Interface"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Bus : position du téléphone, arrêts proches choisis par ligne et destination, sens de circulation distingués",
+   "area": "Système"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Bureau : animation « Bon retour » au déverrouillage de la session",
+   "area": "Interface"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Graphe hud : widget de la barre des tâches, écran de démarrage et de verrouillage",
+   "area": "Système"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Bureau : le M de Matthew dans la barre des tâches, à l'ouverture de session et sur l'écran de verrouillage",
+   "area": "Interface"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Fond d'écran : le HUD devient un vrai fond d'écran Plasma (icônes par-dessus, visible avec « Afficher le burea",
+   "area": "Interface"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "HUD : thème Vitrine (M holographique, horizon, cartes en verre) et mode fond d'écran KDE",
+   "area": "Interface"
+  },
+  {
    "date": "2026-11-25",
    "title": "Flywheel : un verrou dont le processus est mort est repris tout de suite, pas après 12 h",
    "area": "IA"
@@ -2236,58 +2281,13 @@
    "date": "2026-11-13",
    "title": "Android : mode hors ligne — Matthew injoignable, le téléphone répond quand même",
    "area": "Interface"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "outil phone : routines et journal décrits pour Gemini",
-   "area": "Système"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "Android : mode économie et habitudes d'applis",
-   "area": "Interface"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "Android : historique cherchable, mise en route guidée, widget vivant",
-   "area": "Interface"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "Android : APK 35 → 15,6 Mo, écran verrouillé, Android Auto/Wear, version suivie",
-   "area": "Interface"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "Diagnostics du téléphone lisibles sur Oracle (/api/phone/diag)",
-   "area": "Interface"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "Android : mise à jour par une page d'Oracle, applis de l'utilisateur, boutons réparés",
-   "area": "Interface"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "serveur : un téléphone connecté ne passe plus « hors ligne » au bout de 90 s",
-   "area": "Système"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "Android : ouvrir l'appli relance la connexion (indispensable après une mise à jour)",
-   "area": "Interface"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "Android : la confirmation d'installation ne se perd plus en arrière-plan",
-   "area": "Interface"
   }
  ],
  "live": null,
  "next": null,
  "counters": {
   "tokens": 9258040,
-  "gpu_hours": 1.41,
+  "gpu_hours": 32.84,
   "nights": 5,
   "streak": 3
  },
