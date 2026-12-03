@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Matthew — ce qu'il apprend, exemple par exemple</title>
+<meta name="description" content="Les vrais exemples sur lesquels Matthew s'entraîne : chaque demande, et l'outil ou la réponse qu'il doit apprendre.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23050505'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23B6E3C5'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23B8B8B8' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2e1dbe3d08">
+<style>
+  /* Page à part, sans scène : la même matière que la vitrine (noir, os, un seul vert). */
+  body { background: var(--void); }
+  .ex-wrap { max-width: 1100px; margin: 0 auto; padding: calc(var(--gutter) * 1.2) var(--gutter) 80px; }
+  .ex-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  .ex-top a { color: var(--silver); }
+  .ex-h { font: 400 clamp(40px, 7vw, 88px)/.95 var(--serif); letter-spacing: -.01em; margin: 28px 0 14px; }
+  .ex-h em { color: var(--signal); font-style: italic; }
+  .ex-lede { color: var(--silver); max-width: 62ch; margin: 0 0 8px; }
+  .ex-facts { display: flex; gap: 26px; flex-wrap: wrap; margin: 22px 0 28px; border-top: 1px solid var(--line); padding-top: 14px; }
+  .ex-facts div { min-width: 120px; } .ex-facts dd { margin: 4px 0 0; font: 400 30px/1 var(--serif); }
+  .ex-facts dt { color: var(--mineral); }
+  .ex-bar { position: sticky; top: 0; z-index: 5; background: rgba(5, 5, 5, .92); backdrop-filter: blur(6px);
+    display: flex; gap: 10px; flex-wrap: wrap; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .ex-bar input, .ex-bar select, .ex-bar button { background: var(--graphite); color: var(--bone); border: 1px solid var(--line);
+    font: 400 14px var(--sans); padding: 9px 12px; }
+  .ex-bar input { flex: 1 1 240px; } .ex-bar button { cursor: pointer; } .ex-bar button:hover { border-color: var(--signal); }
+  .ex-count { color: var(--mineral); margin: 14px 0; }
+  .ex-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .ex { border: 1px solid var(--line); padding: 16px 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 760px) { .ex { grid-template-columns: 1fr; } }
+  .ex q { font: 400 21px/1.3 var(--serif); quotes: "« " " »"; color: var(--bone); }
+  .ex .meta { display: flex; gap: 10px; color: var(--mineral); margin-top: 10px; flex-wrap: wrap; }
+  .ex .meta .eval { color: var(--signal); }
+  .ex .out { border-left: 1px solid var(--line); padding-left: 18px; }
+  @media (max-width: 760px) { .ex .out { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: 12px; } }
+  .ex .tool { color: var(--signal); }
+  .ex .args { font: 400 13px/1.6 var(--mono); color: var(--silver); margin: 8px 0 0; padding: 0; list-style: none; word-break: break-word; }
+  .ex .args b { font-weight: 400; color: var(--mineral); }
+  .ex .reply { color: var(--silver); margin: 8px 0 0; }
+  .ex .why { color: var(--mineral); font-size: 13px; margin-top: 8px; }
+  .ex-more { margin: 22px auto 0; display: block; }
+  .ex-note { color: var(--mineral); font-size: 14px; margin-top: 34px; border-top: 1px solid var(--line); padding-top: 14px; max-width: 75ch; }
+</style>
+</head>
+<body>
+<main class="ex-wrap">
+  <div class="ex-top mono"><a href="./" id="back">← Matthew</a><button id="lang" class="textbtn mono" type="button">EN</button></div>
+  <h1 class="ex-h" id="h">Ce qu'il apprend, <em>exemple par exemple.</em></h1>
+  <p class="ex-lede" id="lede"></p>
+  <dl class="ex-facts" id="facts"></dl>
+  <div class="ex-bar" role="search">
+    <input id="q" type="search" autocomplete="off">
+    <select id="f-tool"></select>
+    <select id="f-kind"></select>
+    <select id="f-split"></select>
+    <button id="rand" type="button"></button>
+  </div>
+  <p class="ex-count mono" id="count" aria-live="polite"></p>
+  <ul class="ex-list" id="list"></ul>
+  <button class="ex-more mono" id="more" type="button" hidden></button>
+  <p class="ex-note" id="note"></p>
+</main>
+<script type="module" src="exemples.js?v=85aeff2b79"></script>
+</body>
+</html>

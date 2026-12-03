@@ -42,6 +42,7 @@ const I18N = {
     c2_h: "Chaque lumière est un savoir-faire.",
     c2_p: "Ouvrir une application, retrouver un fichier, chercher la météo, envoyer un message, se souvenir… Plus la lumière est verte, mieux il le maîtrise. Éteinte : il ne l'a pas encore appris.",
     c2_hint: "Choisissez un domaine, ou touchez une lumière dans la base.",
+    ex_link: "Voir les vrais exemples sur lesquels il s'entraîne →",
     h_skills: "Tous ses savoir-faire", p_skills: "La barre : sa précision au dernier examen. Grisé : pas encore appris. Un clic ouvre la fiche.",
 
     c3_h: "Chaque nuit, il apprend.",
@@ -163,6 +164,7 @@ const I18N = {
     c2_h: "Every light is a skill.",
     c2_p: "Opening an app, finding a file, checking the weather, sending a message, remembering… The greener the light, the better it is at it. Off: not learned yet.",
     c2_hint: "Pick a domain, or tap a light in the base.",
+    ex_link: "See the real examples it trains on →",
     h_skills: "All its skills", p_skills: "The bar: accuracy at the last exam. Greyed out: not learned yet. Click for details.",
 
     c3_h: "Every night, it learns.",
