@@ -2283,7 +2283,10 @@
    "area": "Interface"
   }
  ],
- "live": null,
+ "live": {
+  "phase": "prep",
+  "since": "2026-12-03 12:42"
+ },
  "next": null,
  "counters": {
   "tokens": 9258040,
