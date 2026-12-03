@@ -2286,8 +2286,8 @@
   }
  ],
  "live": {
-  "phase": "entraînement",
-  "epoch": 0.97,
+  "phase": "export",
+  "epoch": 1.0,
   "epochs": 1,
   "losses": [
    0.4425,
@@ -2342,10 +2342,11 @@
    0.1241,
    0.1642,
    0.0781,
-   0.1622
+   0.1622,
+   0.114
   ],
   "since": "2026-12-03 12:42",
-  "at": "2026-12-03T15:12:50+01:00",
+  "at": "2026-12-03T15:24:28+01:00",
   "lanes": [
    {
     "label": "deltanet-ep1",
@@ -2355,7 +2356,7 @@
      "1 époque",
      "contexte 3072"
     ],
-    "state": "export",
+    "state": "fini",
     "step": 274,
     "steps": 274,
     "spi": 31.29,
@@ -2430,11 +2431,11 @@
      "rang 32",
      "contexte 3072"
     ],
-    "state": "entraînement",
-    "step": 265,
+    "state": "export",
+    "step": 274,
     "steps": 274,
-    "spi": 34.4,
-    "eta_s": 309,
+    "spi": 30.9,
+    "eta_s": 0,
     "losses": [
      0.4425,
      0.1931,
@@ -2488,7 +2489,8 @@
      0.1241,
      0.1642,
      0.0781,
-     0.1622
+     0.1622,
+     0.114
     ],
     "eval": [],
     "stopped": false
