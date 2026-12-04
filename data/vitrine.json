@@ -1,7 +1,7 @@
 {
  "schema": "matthew.vitrine/1",
  "name": "Matthew",
- "generated": "2026-12-04 12:15",
+ "generated": "2026-12-04 12:38",
  "champion": {
   "since": "2026-11-25",
   "base": "Qwen/Qwen3.5-4B",
@@ -38,7 +38,7 @@
    "domain": "Système",
    "learned_on": "2026-10-22",
    "examples": 8,
-   "accuracy": 0.75
+   "accuracy": 0.875
   },
   {
    "id": "close_camera",
@@ -47,7 +47,7 @@
    "domain": "Système",
    "learned_on": "2026-10-22",
    "examples": 41,
-   "accuracy": 1.0
+   "accuracy": 0.833
   },
   {
    "id": "manage_monitor",
@@ -56,7 +56,7 @@
    "domain": "Système",
    "learned_on": "2026-10-22",
    "examples": 43,
-   "accuracy": 1.0
+   "accuracy": 0.958
   },
   {
    "id": "shutdown",
@@ -74,7 +74,7 @@
    "domain": "Mémoire",
    "learned_on": "2026-10-22",
    "examples": 26,
-   "accuracy": 0.958
+   "accuracy": 1.0
   },
   {
    "id": "recall_memory",
@@ -83,7 +83,7 @@
    "domain": "Mémoire",
    "learned_on": "2026-10-22",
    "examples": 40,
-   "accuracy": 0.75
+   "accuracy": 0.833
   },
   {
    "id": "undo",
@@ -92,7 +92,7 @@
    "domain": "Bureau",
    "learned_on": "2026-10-22",
    "examples": 43,
-   "accuracy": 0.917
+   "accuracy": 1.0
   },
   {
    "id": "browser_control",
@@ -101,7 +101,7 @@
    "domain": "Bureau",
    "learned_on": "2026-10-22",
    "examples": 27,
-   "accuracy": 0.833
+   "accuracy": 0.958
   },
   {
    "id": "code_helper",
@@ -110,7 +110,7 @@
    "domain": "Code",
    "learned_on": "2026-10-22",
    "examples": 13,
-   "accuracy": 0.794
+   "accuracy": 0.967
   },
   {
    "id": "code_studio",
@@ -119,7 +119,7 @@
    "domain": "Code",
    "learned_on": "2026-10-22",
    "examples": 24,
-   "accuracy": 0.5
+   "accuracy": 1.0
   },
   {
    "id": "computer_control",
@@ -128,7 +128,7 @@
    "domain": "Bureau",
    "learned_on": "2026-10-22",
    "examples": 31,
-   "accuracy": 0.833
+   "accuracy": 0.867
   },
   {
    "id": "computer_settings",
@@ -137,7 +137,7 @@
    "domain": "Système",
    "learned_on": "2026-10-22",
    "examples": 42,
-   "accuracy": 0.917
+   "accuracy": 0.833
   },
   {
    "id": "desktop_control",
@@ -155,7 +155,7 @@
    "domain": "Bureau",
    "learned_on": "2026-10-22",
    "examples": 33,
-   "accuracy": 0.817
+   "accuracy": 0.917
   },
   {
    "id": "file_processor",
@@ -164,7 +164,7 @@
    "domain": "Bureau",
    "learned_on": "2026-10-22",
    "examples": 41,
-   "accuracy": 0.972
+   "accuracy": 1.0
   },
   {
    "id": "flight_finder",
@@ -173,7 +173,7 @@
    "domain": "Infos",
    "learned_on": "2026-10-22",
    "examples": 42,
-   "accuracy": 0.976
+   "accuracy": 1.0
   },
   {
    "id": "game_updater",
@@ -182,7 +182,7 @@
    "domain": "Système",
    "learned_on": "2026-10-22",
    "examples": 44,
-   "accuracy": 0.861
+   "accuracy": 1.0
   },
   {
    "id": "open_app",
@@ -200,7 +200,7 @@
    "domain": "Communication",
    "learned_on": "2026-10-22",
    "examples": 44,
-   "accuracy": 0.857
+   "accuracy": 0.976
   },
   {
    "id": "repository_review",
@@ -209,7 +209,7 @@
    "domain": "Code",
    "learned_on": "2026-10-22",
    "examples": 39,
-   "accuracy": 0.625
+   "accuracy": 0.972
   },
   {
    "id": "send_message",
@@ -245,7 +245,7 @@
    "domain": "Infos",
    "learned_on": "2026-10-22",
    "examples": 31,
-   "accuracy": 0.575
+   "accuracy": 0.825
   },
   {
    "id": "youtube_video",
@@ -254,7 +254,7 @@
    "domain": "Infos",
    "learned_on": "2026-10-22",
    "examples": 36,
-   "accuracy": 0.75
+   "accuracy": 0.9
   },
   {
    "id": "agenda",
@@ -263,7 +263,7 @@
    "domain": "Autres",
    "learned_on": "2026-11-19",
    "examples": 25,
-   "accuracy": 0.658
+   "accuracy": 1.0
   },
   {
    "id": "blind_test",
@@ -299,7 +299,7 @@
    "domain": "Noyau",
    "learned_on": "2026-10-22",
    "examples": 29,
-   "accuracy": 0.896
+   "accuracy": 0.938
   },
   {
    "id": "decisions",
@@ -344,7 +344,7 @@
    "domain": "Noyau",
    "learned_on": "2026-10-22",
    "examples": 43,
-   "accuracy": 0.917
+   "accuracy": 0.958
   },
   {
    "id": "forget_about",
@@ -353,7 +353,7 @@
    "domain": "Mémoire",
    "learned_on": "2026-10-22",
    "examples": 32,
-   "accuracy": 0.7
+   "accuracy": 0.9
   },
   {
    "id": "goals",
@@ -362,7 +362,7 @@
    "domain": "Mémoire",
    "learned_on": "2026-10-22",
    "examples": 26,
-   "accuracy": 0.887
+   "accuracy": 0.982
   },
   {
    "id": "incidents",
@@ -380,7 +380,7 @@
    "domain": "Système",
    "learned_on": "2026-10-22",
    "examples": 42,
-   "accuracy": 0.833
+   "accuracy": 1.0
   },
   {
    "id": "matthew",
@@ -389,7 +389,7 @@
    "domain": "Noyau",
    "learned_on": "2026-10-22",
    "examples": 43,
-   "accuracy": 0.833
+   "accuracy": 0.792
   },
   {
    "id": "mcp",
@@ -398,7 +398,7 @@
    "domain": "Noyau",
    "learned_on": "2026-10-22",
    "examples": 9,
-   "accuracy": 0.944
+   "accuracy": 1.0
   },
   {
    "id": "meeting",
@@ -407,7 +407,7 @@
    "domain": "Communication",
    "learned_on": "2026-10-22",
    "examples": 38,
-   "accuracy": 0.8
+   "accuracy": 1.0
   },
   {
    "id": "model_compare",
@@ -416,7 +416,7 @@
    "domain": "Autres",
    "learned_on": "2026-11-19",
    "examples": 3,
-   "accuracy": 0.75
+   "accuracy": 1.0
   },
   {
    "id": "music",
@@ -452,7 +452,7 @@
    "domain": "Bureau",
    "learned_on": "2026-10-22",
    "examples": 39,
-   "accuracy": 0.458
+   "accuracy": 0.583
   },
   {
    "id": "portable",
@@ -1035,6 +1035,69 @@
     "web_search": 0.575,
     "youtube_video": 0.75
    }
+  },
+  {
+   "date": "2026-12-04",
+   "score": {
+    "composite": 0.94,
+    "tool_name": 0.98,
+    "tool_args": 0.918,
+    "irrelevance": 0.918,
+    "valid": 1.0,
+    "latency_p50": 5.964
+   },
+   "promoted": false,
+   "examples": 2551,
+   "per_tool": {
+    "agenda": 1.0,
+    "briefing": 1.0,
+    "browser_control": 0.958,
+    "capabilities": 0.938,
+    "close_camera": 0.833,
+    "code_helper": 0.967,
+    "code_studio": 1.0,
+    "computer_control": 0.867,
+    "computer_settings": 0.833,
+    "decisions": 1.0,
+    "deep_research": 0.75,
+    "desktop_control": 1.0,
+    "documents": 1.0,
+    "extensions": 0.958,
+    "file_controller": 0.917,
+    "file_processor": 1.0,
+    "flight_finder": 1.0,
+    "forget_about": 0.9,
+    "game_updater": 1.0,
+    "goals": 0.982,
+    "incidents": 1.0,
+    "local_health_check": 1.0,
+    "manage_monitor": 0.958,
+    "matthew": 0.792,
+    "mcp": 1.0,
+    "meeting": 1.0,
+    "model_compare": 1.0,
+    "open_app": 1.0,
+    "open_itinerary": 1.0,
+    "pilot": 0.583,
+    "portable": 1.0,
+    "quotas": 1.0,
+    "recall_episodes": 0.917,
+    "recall_memory": 0.833,
+    "reminder": 0.976,
+    "repository_review": 0.972,
+    "save_memory": 1.0,
+    "screen_process": 0.875,
+    "self_state": 1.0,
+    "send_message": 0.944,
+    "shutdown": 1.0,
+    "skills": 1.0,
+    "system_status": 1.0,
+    "undo": 1.0,
+    "usage_report": 1.0,
+    "weather_report": 1.0,
+    "web_search": 0.825,
+    "youtube_video": 0.9
+   }
   }
  ],
  "cycles": [
@@ -1109,10 +1172,14 @@
   {
    "date": "2026-11-25",
    "outcome": "candidat non promu"
+  },
+  {
+   "date": "2026-12-04",
+   "outcome": "candidat non promu"
   }
  ],
  "tokens": {
-  "matthew": 11541520,
+  "matthew": 11837948,
   "school": 831962
  },
  "showcase": [
@@ -1131,7 +1198,7 @@
     "2026-12-04": {
      "chosen": "agenda",
      "ok": true,
-     "ms": 20799,
+     "ms": 21601,
      "answer": null
     }
    }
@@ -1151,7 +1218,7 @@
     "2026-12-04": {
      "chosen": "briefing",
      "ok": true,
-     "ms": 19852,
+     "ms": 5583,
      "answer": null
     }
    }
@@ -1171,7 +1238,7 @@
     "2026-12-04": {
      "chosen": "browser_control",
      "ok": true,
-     "ms": 21498,
+     "ms": 8516,
      "answer": null
     }
    }
@@ -1191,7 +1258,7 @@
     "2026-12-04": {
      "chosen": "capabilities",
      "ok": true,
-     "ms": 22286,
+     "ms": 6337,
      "answer": null
     }
    }
@@ -1211,7 +1278,7 @@
     "2026-12-04": {
      "chosen": "close_camera",
      "ok": true,
-     "ms": 17654,
+     "ms": 6526,
      "answer": null
     }
    }
@@ -1231,7 +1298,7 @@
     "2026-12-04": {
      "chosen": "code_helper",
      "ok": true,
-     "ms": 22710,
+     "ms": 14003,
      "answer": null
     }
    }
@@ -1251,7 +1318,7 @@
     "2026-12-04": {
      "chosen": "code_studio",
      "ok": true,
-     "ms": 20794,
+     "ms": 11371,
      "answer": null
     }
    }
@@ -1271,7 +1338,7 @@
     "2026-12-04": {
      "chosen": "computer_control",
      "ok": true,
-     "ms": 24441,
+     "ms": 15476,
      "answer": null
     }
    }
@@ -1291,7 +1358,7 @@
     "2026-12-04": {
      "chosen": "computer_settings",
      "ok": true,
-     "ms": 19455,
+     "ms": 12682,
      "answer": null
     }
    }
@@ -1311,7 +1378,7 @@
     "2026-12-04": {
      "chosen": "decisions",
      "ok": true,
-     "ms": 19024,
+     "ms": 8553,
      "answer": null
     }
    }
@@ -1331,7 +1398,7 @@
     "2026-12-04": {
      "chosen": "deep_research",
      "ok": true,
-     "ms": 21408,
+     "ms": 13301,
      "answer": null
     }
    }
@@ -1351,7 +1418,7 @@
     "2026-12-04": {
      "chosen": "desktop_control",
      "ok": true,
-     "ms": 22142,
+     "ms": 5295,
      "answer": null
     }
    }
@@ -1371,7 +1438,7 @@
     "2026-12-04": {
      "chosen": "documents",
      "ok": true,
-     "ms": 23883,
+     "ms": 7638,
      "answer": null
     }
    }
@@ -1391,7 +1458,7 @@
     "2026-12-04": {
      "chosen": "email",
      "ok": true,
-     "ms": 23356,
+     "ms": 6706,
      "answer": null
     }
    }
@@ -1411,7 +1478,7 @@
     "2026-12-04": {
      "chosen": "extensions",
      "ok": true,
-     "ms": 19786,
+     "ms": 7229,
      "answer": null
     }
    }
@@ -1431,7 +1498,7 @@
     "2026-12-04": {
      "chosen": "file_controller",
      "ok": true,
-     "ms": 21787,
+     "ms": 6806,
      "answer": null
     }
    }
@@ -1451,7 +1518,7 @@
     "2026-12-04": {
      "chosen": "file_processor",
      "ok": true,
-     "ms": 19563,
+     "ms": 6883,
      "answer": null
     }
    }
@@ -1471,7 +1538,7 @@
     "2026-12-04": {
      "chosen": "flight_finder",
      "ok": true,
-     "ms": 22468,
+     "ms": 10440,
      "answer": null
     }
    }
@@ -1491,7 +1558,7 @@
     "2026-12-04": {
      "chosen": "forget_about",
      "ok": true,
-     "ms": 16855,
+     "ms": 5697,
      "answer": null
     }
    }
@@ -1511,7 +1578,7 @@
     "2026-12-04": {
      "chosen": "game_updater",
      "ok": true,
-     "ms": 20593,
+     "ms": 9435,
      "answer": null
     }
    }
@@ -1531,7 +1598,7 @@
     "2026-12-04": {
      "chosen": "goals",
      "ok": true,
-     "ms": 17684,
+     "ms": 5535,
      "answer": null
     }
    }
@@ -1551,7 +1618,7 @@
     "2026-12-04": {
      "chosen": "incidents",
      "ok": true,
-     "ms": 17188,
+     "ms": 5841,
      "answer": null
     }
    }
@@ -1571,7 +1638,7 @@
     "2026-12-04": {
      "chosen": "local_health_check",
      "ok": true,
-     "ms": 18042,
+     "ms": 4339,
      "answer": null
     }
    }
@@ -1591,7 +1658,7 @@
     "2026-12-04": {
      "chosen": "manage_monitor",
      "ok": true,
-     "ms": 17398,
+     "ms": 5201,
      "answer": null
     }
    }
@@ -1611,7 +1678,7 @@
     "2026-12-04": {
      "chosen": "matthew",
      "ok": true,
-     "ms": 19385,
+     "ms": 6701,
      "answer": null
     }
    }
@@ -1631,7 +1698,7 @@
     "2026-12-04": {
      "chosen": "mcp",
      "ok": true,
-     "ms": 18160,
+     "ms": 5443,
      "answer": null
     }
    }
@@ -1651,7 +1718,7 @@
     "2026-12-04": {
      "chosen": "meeting",
      "ok": true,
-     "ms": 17770,
+     "ms": 5136,
      "answer": null
     }
    }
@@ -1671,7 +1738,7 @@
     "2026-12-04": {
      "chosen": "model_compare",
      "ok": true,
-     "ms": 17999,
+     "ms": 6475,
      "answer": null
     }
    }
@@ -1691,7 +1758,7 @@
     "2026-12-04": {
      "chosen": "music",
      "ok": true,
-     "ms": 17637,
+     "ms": 5457,
      "answer": null
     }
    }
@@ -1711,7 +1778,7 @@
     "2026-12-04": {
      "chosen": "open_app",
      "ok": true,
-     "ms": 16397,
+     "ms": 5060,
      "answer": null
     }
    }
@@ -1731,7 +1798,7 @@
     "2026-12-04": {
      "chosen": "open_itinerary",
      "ok": true,
-     "ms": 22320,
+     "ms": 7078,
      "answer": null
     }
    }
@@ -1751,7 +1818,7 @@
     "2026-12-04": {
      "chosen": "phone",
      "ok": true,
-     "ms": 20776,
+     "ms": 7145,
      "answer": null
     }
    }
@@ -1771,7 +1838,7 @@
     "2026-12-04": {
      "chosen": "pilot",
      "ok": true,
-     "ms": 22875,
+     "ms": 8996,
      "answer": null
     }
    }
@@ -1791,7 +1858,7 @@
     "2026-12-04": {
      "chosen": "portable",
      "ok": true,
-     "ms": 17299,
+     "ms": 5534,
      "answer": null
     }
    }
@@ -1811,7 +1878,7 @@
     "2026-12-04": {
      "chosen": "quotas",
      "ok": true,
-     "ms": 17888,
+     "ms": 4497,
      "answer": null
     }
    }
@@ -1831,7 +1898,7 @@
     "2026-12-04": {
      "chosen": "recall_conversation",
      "ok": true,
-     "ms": 19468,
+     "ms": 4752,
      "answer": null
     }
    }
@@ -1851,7 +1918,7 @@
     "2026-12-04": {
      "chosen": "recall_episodes",
      "ok": true,
-     "ms": 19588,
+     "ms": 5185,
      "answer": null
     }
    }
@@ -1871,7 +1938,7 @@
     "2026-12-04": {
      "chosen": "recall_memory",
      "ok": true,
-     "ms": 17961,
+     "ms": 4781,
      "answer": null
     }
    }
@@ -1891,7 +1958,7 @@
     "2026-12-04": {
      "chosen": "reminder",
      "ok": true,
-     "ms": 22576,
+     "ms": 7221,
      "answer": null
     }
    }
@@ -1911,7 +1978,7 @@
     "2026-12-04": {
      "chosen": "repository_review",
      "ok": true,
-     "ms": 23398,
+     "ms": 6256,
      "answer": null
     }
    }
@@ -1931,7 +1998,7 @@
     "2026-12-04": {
      "chosen": "save_memory",
      "ok": true,
-     "ms": 23584,
+     "ms": 6531,
      "answer": null
     }
    }
@@ -1951,7 +2018,7 @@
     "2026-12-04": {
      "chosen": "screen_process",
      "ok": true,
-     "ms": 21316,
+     "ms": 6733,
      "answer": null
     }
    }
@@ -1971,7 +2038,7 @@
     "2026-12-04": {
      "chosen": "self_state",
      "ok": true,
-     "ms": 19991,
+     "ms": 4426,
      "answer": null
     }
    }
@@ -1991,7 +2058,7 @@
     "2026-12-04": {
      "chosen": "send_message",
      "ok": true,
-     "ms": 21828,
+     "ms": 7070,
      "answer": null
     }
    }
@@ -2011,7 +2078,7 @@
     "2026-12-04": {
      "chosen": "pilot",
      "ok": false,
-     "ms": 23960,
+     "ms": 4861,
      "answer": null
     }
    }
@@ -2031,7 +2098,7 @@
     "2026-12-04": {
      "chosen": null,
      "ok": false,
-     "ms": 17156,
+     "ms": 4583,
      "answer": null
     }
    }
@@ -2051,7 +2118,7 @@
     "2026-12-04": {
      "chosen": "system_status",
      "ok": true,
-     "ms": 16808,
+     "ms": 4335,
      "answer": null
     }
    }
@@ -2071,7 +2138,7 @@
     "2026-12-04": {
      "chosen": "undo",
      "ok": true,
-     "ms": 18284,
+     "ms": 4932,
      "answer": null
     }
    }
@@ -2091,7 +2158,7 @@
     "2026-12-04": {
      "chosen": null,
      "ok": true,
-     "ms": 34180,
+     "ms": 8173,
      "answer": "J'aime les deux, mais si je devais choisir, je dirais les chats – ils sont toujours un mystère et toujours amusants. Et toi, tu es plutôt chat ou chien ?"
     }
    }
@@ -2111,7 +2178,7 @@
     "2026-12-04": {
      "chosen": null,
      "ok": true,
-     "ms": 20438,
+     "ms": 4992,
      "answer": "Bonne soirée, à demain !"
     }
    }
@@ -2131,7 +2198,7 @@
     "2026-12-04": {
      "chosen": null,
      "ok": true,
-     "ms": 20529,
+     "ms": 5659,
      "answer": "Bien sûr, je peux reformuler ta dernière phrase."
     }
    }
@@ -2151,7 +2218,7 @@
     "2026-12-04": {
      "chosen": null,
      "ok": true,
-     "ms": 24487,
+     "ms": 6826,
      "answer": "De rien, c'est avec plaisir ! Je suis là si tu as besoin de quoi que ce soit d'autre."
     }
    }
@@ -2171,7 +2238,7 @@
     "2026-12-04": {
      "chosen": null,
      "ok": true,
-     "ms": 25556,
+     "ms": 7425,
      "answer": "Je n'ai pas d'outil pour allumer le chauffage de ton chalet. Je peux par contre vérifier si tu as un agenda de maintenance ou un rappel pour le faire."
     }
    }
@@ -2191,7 +2258,7 @@
     "2026-12-04": {
      "chosen": null,
      "ok": true,
-     "ms": 22712,
+     "ms": 6066,
      "answer": "Je n'ai pas d'outil pour commander le chauffage, je ne peux pas le faire à ta place."
     }
    }
@@ -2211,7 +2278,7 @@
     "2026-12-04": {
      "chosen": null,
      "ok": true,
-     "ms": 24897,
+     "ms": 5349,
      "answer": "Je n'ai pas d'outil pour faire ça pour le moment."
     }
    }
@@ -2231,7 +2298,7 @@
     "2026-12-04": {
      "chosen": null,
      "ok": true,
-     "ms": 22891,
+     "ms": 5984,
      "answer": "Je n'ai pas d'outil pour réserver un rendez-vous médical. Je peux t'aider à trouver le numéro de la clinique ou à rédiger un message pour que tu le fasses toi-même."
     }
    }
@@ -2639,21 +2706,12 @@
    "area": "Voix"
   }
  ],
- "live": {
-  "phase": "duel",
-  "epoch": null,
-  "epochs": 0,
-  "losses": [],
-  "since": "2026-12-04 08:57",
-  "done": 722,
-  "total": 722,
-  "right": 628
- },
+ "live": null,
  "next": null,
  "counters": {
-  "tokens": 11541520,
+  "tokens": 11837948,
   "gpu_hours": 35.49,
-  "nights": 5,
+  "nights": 6,
   "streak": 3
  },
  "specialties": [
@@ -2709,7 +2767,7 @@
   }
  ],
  "cloud": {
-  "judged": "20261124-133552",
+  "judged": "20261203-123910",
   "next_pull": null
  },
  "replay": {
