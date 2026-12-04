@@ -1,7 +1,7 @@
 {
  "schema": "matthew.vitrine/1",
  "name": "Matthew",
- "generated": "2026-12-04 20:58",
+ "generated": "2026-12-04 21:05",
  "champion": {
   "since": "2026-11-25",
   "base": "Qwen/Qwen3.5-4B",
@@ -17,7 +17,7 @@
   "eval_n": 361
  },
  "coverage": {
-  "tools_total": 57,
+  "tools_total": 59,
   "tools_covered": 52,
   "examples": 1647
  },
@@ -266,6 +266,15 @@
    "accuracy": 1.0
   },
   {
+   "id": "atelier",
+   "label": "atelier",
+   "label_en": "atelier",
+   "domain": "Autres",
+   "learned_on": null,
+   "examples": 0,
+   "accuracy": null
+  },
+  {
    "id": "blind_test",
    "label": "blind test",
    "label_en": "blind test",
@@ -435,6 +444,15 @@
    "learned_on": "2026-10-22",
    "examples": 41,
    "accuracy": 1.0
+  },
+  {
+   "id": "personality",
+   "label": "personality",
+   "label_en": "personality",
+   "domain": "Autres",
+   "learned_on": null,
+   "examples": 0,
+   "accuracy": null
   },
   {
    "id": "phone",
@@ -1179,7 +1197,7 @@
   }
  ],
  "tokens": {
-  "matthew": 13360189,
+  "matthew": 13373426,
   "school": 831962
  },
  "showcase": [
@@ -2712,13 +2730,13 @@
   "epochs": 0,
   "losses": [],
   "since": "2026-12-04 12:38",
-  "done": 310,
+  "done": 315,
   "total": 722,
-  "right": 267
+  "right": 271
  },
  "next": null,
  "counters": {
-  "tokens": 13360189,
+  "tokens": 13373426,
   "gpu_hours": 37.87,
   "nights": 6,
   "streak": 3
