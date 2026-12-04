@@ -1,7 +1,7 @@
 {
  "schema": "matthew.vitrine/1",
  "name": "Matthew",
- "generated": "2026-12-04 16:03",
+ "generated": "2026-12-04 16:09",
  "champion": {
   "since": "2026-11-25",
   "base": "Qwen/Qwen3.5-4B",
@@ -1179,7 +1179,7 @@
   }
  ],
  "tokens": {
-  "matthew": 12239679,
+  "matthew": 12251293,
   "school": 831962
  },
  "showcase": [
@@ -2307,6 +2307,11 @@
  "changes": [
   {
    "date": "2026-12-04",
+   "title": "Atelier : mémoire spatiale autour des mondes 3D (confiance, artefacts, versions d'affichage) et 4 modes de vue",
+   "area": "Système"
+  },
+  {
+   "date": "2026-12-04",
    "title": "Mode atelier, phases 2 à 4 : mémoire des lieux, reconnaissance, mondes 3D (Gaussian Splatting sur Kaggle), out",
    "area": "Système"
   },
@@ -2699,11 +2704,6 @@
    "date": "2026-11-13",
    "title": "capabilities.runall : toutes les suites, isolées des vraies données, fuites signalées",
    "area": "Fiabilité"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "nightshift.selftest 5 : attendre jusqu'à 15 s la mort du petit-fils (instable sous charge)",
-   "area": "Fiabilité"
   }
  ],
  "live": {
@@ -2712,13 +2712,13 @@
   "epochs": 0,
   "losses": [],
   "since": "2026-12-04 12:38",
-  "done": 280,
+  "done": 287,
   "total": 722,
-  "right": 241
+  "right": 246
  },
  "next": null,
  "counters": {
-  "tokens": 12239679,
+  "tokens": 12251293,
   "gpu_hours": 37.87,
   "nights": 6,
   "streak": 3
