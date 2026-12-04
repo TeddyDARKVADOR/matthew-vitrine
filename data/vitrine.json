@@ -1,7 +1,7 @@
 {
  "schema": "matthew.vitrine/1",
  "name": "Matthew",
- "generated": "2026-12-04 20:01",
+ "generated": "2026-12-04 20:42",
  "champion": {
   "since": "2026-11-25",
   "base": "Qwen/Qwen3.5-4B",
@@ -1179,7 +1179,7 @@
   }
  ],
  "tokens": {
-  "matthew": 13274415,
+  "matthew": 13328288,
   "school": 831962
  },
  "showcase": [
@@ -2307,6 +2307,11 @@
  "changes": [
   {
    "date": "2026-12-04",
+   "title": "Atelier : mémoire spatiale persistante — fusion contrôlée par les caméras, ajustement commun, versions réversi",
+   "area": "Système"
+  },
+  {
+   "date": "2026-12-04",
    "title": "Atelier : fusion d'une nouvelle capture dans un lieu connu (RANSAC + contrôle ICP), sans rien perdre",
    "area": "Système"
   },
@@ -2699,11 +2704,6 @@
    "date": "2026-11-13",
    "title": "Page santé sur Oracle (/sante), ouverte depuis Réglages → Santé de Matthew",
    "area": "Interface"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "Sauvegarde d'Oracle sur le PC (deployment/pullbackup.sh)",
-   "area": "Système"
   }
  ],
  "live": {
@@ -2712,13 +2712,13 @@
   "epochs": 0,
   "losses": [],
   "since": "2026-12-04 12:38",
-  "done": 276,
+  "done": 298,
   "total": 722,
-  "right": 241
+  "right": 258
  },
  "next": null,
  "counters": {
-  "tokens": 13274415,
+  "tokens": 13328288,
   "gpu_hours": 37.87,
   "nights": 6,
   "streak": 3
