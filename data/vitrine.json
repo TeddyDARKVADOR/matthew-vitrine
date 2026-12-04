@@ -1,7 +1,7 @@
 {
  "schema": "matthew.vitrine/1",
  "name": "Matthew",
- "generated": "2026-12-04 11:47",
+ "generated": "2026-12-04 12:15",
  "champion": {
   "since": "2026-11-25",
   "base": "Qwen/Qwen3.5-4B",
@@ -1112,7 +1112,7 @@
   }
  ],
  "tokens": {
-  "matthew": 11262811,
+  "matthew": 11541520,
   "school": 831962
  },
  "showcase": [
@@ -1126,6 +1126,12 @@
      "chosen": "agenda",
      "ok": true,
      "ms": 27076,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "agenda",
+     "ok": true,
+     "ms": 20799,
      "answer": null
     }
    }
@@ -1141,6 +1147,12 @@
      "ok": true,
      "ms": 11035,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "briefing",
+     "ok": true,
+     "ms": 19852,
+     "answer": null
     }
    }
   },
@@ -1154,6 +1166,12 @@
      "chosen": "browser_control",
      "ok": true,
      "ms": 17062,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "browser_control",
+     "ok": true,
+     "ms": 21498,
      "answer": null
     }
    }
@@ -1169,6 +1187,12 @@
      "ok": true,
      "ms": 12053,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "capabilities",
+     "ok": true,
+     "ms": 22286,
+     "answer": null
     }
    }
   },
@@ -1182,6 +1206,12 @@
      "chosen": "close_camera",
      "ok": true,
      "ms": 8916,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "close_camera",
+     "ok": true,
+     "ms": 17654,
      "answer": null
     }
    }
@@ -1197,6 +1227,12 @@
      "ok": true,
      "ms": 16468,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "code_helper",
+     "ok": true,
+     "ms": 22710,
+     "answer": null
     }
    }
   },
@@ -1210,6 +1246,12 @@
      "chosen": "code_studio",
      "ok": true,
      "ms": 17552,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "code_studio",
+     "ok": true,
+     "ms": 20794,
      "answer": null
     }
    }
@@ -1225,6 +1267,12 @@
      "ok": true,
      "ms": 14649,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "computer_control",
+     "ok": true,
+     "ms": 24441,
+     "answer": null
     }
    }
   },
@@ -1238,6 +1286,12 @@
      "chosen": "computer_settings",
      "ok": true,
      "ms": 15056,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "computer_settings",
+     "ok": true,
+     "ms": 19455,
      "answer": null
     }
    }
@@ -1253,6 +1307,12 @@
      "ok": true,
      "ms": 13023,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "decisions",
+     "ok": true,
+     "ms": 19024,
+     "answer": null
     }
    }
   },
@@ -1266,6 +1326,12 @@
      "chosen": "deep_research",
      "ok": true,
      "ms": 17005,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "deep_research",
+     "ok": true,
+     "ms": 21408,
      "answer": null
     }
    }
@@ -1281,6 +1347,12 @@
      "ok": true,
      "ms": 11458,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "desktop_control",
+     "ok": true,
+     "ms": 22142,
+     "answer": null
     }
    }
   },
@@ -1294,6 +1366,12 @@
      "chosen": "documents",
      "ok": true,
      "ms": 15022,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "documents",
+     "ok": true,
+     "ms": 23883,
      "answer": null
     }
    }
@@ -1309,6 +1387,12 @@
      "ok": true,
      "ms": 12679,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "email",
+     "ok": true,
+     "ms": 23356,
+     "answer": null
     }
    }
   },
@@ -1322,6 +1406,12 @@
      "chosen": "extensions",
      "ok": true,
      "ms": 11076,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "extensions",
+     "ok": true,
+     "ms": 19786,
      "answer": null
     }
    }
@@ -1337,6 +1427,12 @@
      "ok": true,
      "ms": 12838,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "file_controller",
+     "ok": true,
+     "ms": 21787,
+     "answer": null
     }
    }
   },
@@ -1350,6 +1446,12 @@
      "chosen": "file_processor",
      "ok": true,
      "ms": 12591,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "file_processor",
+     "ok": true,
+     "ms": 19563,
      "answer": null
     }
    }
@@ -1365,6 +1467,12 @@
      "ok": true,
      "ms": 17057,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "flight_finder",
+     "ok": true,
+     "ms": 22468,
+     "answer": null
     }
    }
   },
@@ -1378,6 +1486,12 @@
      "chosen": "forget_about",
      "ok": true,
      "ms": 8718,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "forget_about",
+     "ok": true,
+     "ms": 16855,
      "answer": null
     }
    }
@@ -1393,6 +1507,12 @@
      "ok": true,
      "ms": 14513,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "game_updater",
+     "ok": true,
+     "ms": 20593,
+     "answer": null
     }
    }
   },
@@ -1406,6 +1526,12 @@
      "chosen": "goals",
      "ok": true,
      "ms": 8364,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "goals",
+     "ok": true,
+     "ms": 17684,
      "answer": null
     }
    }
@@ -1421,6 +1547,12 @@
      "ok": true,
      "ms": 8882,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "incidents",
+     "ok": true,
+     "ms": 17188,
+     "answer": null
     }
    }
   },
@@ -1434,6 +1566,12 @@
      "chosen": "local_health_check",
      "ok": true,
      "ms": 6734,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "local_health_check",
+     "ok": true,
+     "ms": 18042,
      "answer": null
     }
    }
@@ -1449,6 +1587,12 @@
      "ok": true,
      "ms": 7935,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "manage_monitor",
+     "ok": true,
+     "ms": 17398,
+     "answer": null
     }
    }
   },
@@ -1462,6 +1606,12 @@
      "chosen": "matthew",
      "ok": true,
      "ms": 11841,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "matthew",
+     "ok": true,
+     "ms": 19385,
      "answer": null
     }
    }
@@ -1477,6 +1627,12 @@
      "ok": true,
      "ms": 10028,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "mcp",
+     "ok": true,
+     "ms": 18160,
+     "answer": null
     }
    }
   },
@@ -1490,6 +1646,12 @@
      "chosen": "meeting",
      "ok": true,
      "ms": 9550,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "meeting",
+     "ok": true,
+     "ms": 17770,
      "answer": null
     }
    }
@@ -1505,6 +1667,12 @@
      "ok": true,
      "ms": 11174,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "model_compare",
+     "ok": true,
+     "ms": 17999,
+     "answer": null
     }
    }
   },
@@ -1518,6 +1686,12 @@
      "chosen": "music",
      "ok": true,
      "ms": 9937,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "music",
+     "ok": true,
+     "ms": 17637,
      "answer": null
     }
    }
@@ -1533,6 +1707,12 @@
      "ok": true,
      "ms": 8576,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "open_app",
+     "ok": true,
+     "ms": 16397,
+     "answer": null
     }
    }
   },
@@ -1546,6 +1726,12 @@
      "chosen": "open_itinerary",
      "ok": true,
      "ms": 11696,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "open_itinerary",
+     "ok": true,
+     "ms": 22320,
      "answer": null
     }
    }
@@ -1561,6 +1747,12 @@
      "ok": true,
      "ms": 12375,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "phone",
+     "ok": true,
+     "ms": 20776,
+     "answer": null
     }
    }
   },
@@ -1574,6 +1766,12 @@
      "chosen": "pilot",
      "ok": true,
      "ms": 16250,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "pilot",
+     "ok": true,
+     "ms": 22875,
      "answer": null
     }
    }
@@ -1589,6 +1787,12 @@
      "ok": true,
      "ms": 9773,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "portable",
+     "ok": true,
+     "ms": 17299,
+     "answer": null
     }
    }
   },
@@ -1602,6 +1806,12 @@
      "chosen": "quotas",
      "ok": true,
      "ms": 8374,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "quotas",
+     "ok": true,
+     "ms": 17888,
      "answer": null
     }
    }
@@ -1617,6 +1827,12 @@
      "ok": true,
      "ms": 8130,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "recall_conversation",
+     "ok": true,
+     "ms": 19468,
+     "answer": null
     }
    }
   },
@@ -1630,6 +1846,12 @@
      "chosen": "recall_episodes",
      "ok": true,
      "ms": 10290,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "recall_episodes",
+     "ok": true,
+     "ms": 19588,
      "answer": null
     }
    }
@@ -1645,6 +1867,12 @@
      "ok": true,
      "ms": 8742,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "recall_memory",
+     "ok": true,
+     "ms": 17961,
+     "answer": null
     }
    }
   },
@@ -1658,6 +1886,12 @@
      "chosen": "reminder",
      "ok": true,
      "ms": 10906,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "reminder",
+     "ok": true,
+     "ms": 22576,
      "answer": null
     }
    }
@@ -1673,6 +1907,12 @@
      "ok": true,
      "ms": 10453,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "repository_review",
+     "ok": true,
+     "ms": 23398,
+     "answer": null
     }
    }
   },
@@ -1686,6 +1926,12 @@
      "chosen": "save_memory",
      "ok": true,
      "ms": 11585,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "save_memory",
+     "ok": true,
+     "ms": 23584,
      "answer": null
     }
    }
@@ -1701,6 +1947,12 @@
      "ok": true,
      "ms": 10732,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "screen_process",
+     "ok": true,
+     "ms": 21316,
+     "answer": null
     }
    }
   },
@@ -1714,6 +1966,12 @@
      "chosen": "self_state",
      "ok": true,
      "ms": 5521,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "self_state",
+     "ok": true,
+     "ms": 19991,
      "answer": null
     }
    }
@@ -1729,6 +1987,12 @@
      "ok": true,
      "ms": 9488,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "send_message",
+     "ok": true,
+     "ms": 21828,
+     "answer": null
     }
    }
   },
@@ -1742,6 +2006,12 @@
      "chosen": "pilot",
      "ok": false,
      "ms": 6164,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "pilot",
+     "ok": false,
+     "ms": 23960,
      "answer": null
     }
    }
@@ -1757,6 +2027,12 @@
      "ok": true,
      "ms": 7835,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": null,
+     "ok": false,
+     "ms": 17156,
+     "answer": null
     }
    }
   },
@@ -1770,6 +2046,12 @@
      "chosen": "system_status",
      "ok": true,
      "ms": 5424,
+     "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "system_status",
+     "ok": true,
+     "ms": 16808,
      "answer": null
     }
    }
@@ -1785,6 +2067,12 @@
      "ok": true,
      "ms": 6201,
      "answer": null
+    },
+    "2026-12-04": {
+     "chosen": "undo",
+     "ok": true,
+     "ms": 18284,
+     "answer": null
     }
    }
   },
@@ -1798,6 +2086,12 @@
      "chosen": null,
      "ok": true,
      "ms": 10730,
+     "answer": "J'aime les deux, mais si je devais choisir, je dirais les chats – ils sont toujours un mystère et toujours amusants. Et toi, tu es plutôt chat ou chien ?"
+    },
+    "2026-12-04": {
+     "chosen": null,
+     "ok": true,
+     "ms": 34180,
      "answer": "J'aime les deux, mais si je devais choisir, je dirais les chats – ils sont toujours un mystère et toujours amusants. Et toi, tu es plutôt chat ou chien ?"
     }
    }
@@ -1813,6 +2107,12 @@
      "ok": true,
      "ms": 6267,
      "answer": "Bonne soirée, à demain !"
+    },
+    "2026-12-04": {
+     "chosen": null,
+     "ok": true,
+     "ms": 20438,
+     "answer": "Bonne soirée, à demain !"
     }
    }
   },
@@ -1826,6 +2126,12 @@
      "chosen": null,
      "ok": true,
      "ms": 6860,
+     "answer": "Bien sûr, je peux reformuler ta dernière phrase."
+    },
+    "2026-12-04": {
+     "chosen": null,
+     "ok": true,
+     "ms": 20529,
      "answer": "Bien sûr, je peux reformuler ta dernière phrase."
     }
    }
@@ -1841,6 +2147,12 @@
      "ok": true,
      "ms": 8391,
      "answer": "De rien, c'est avec plaisir ! Je suis là si tu as besoin de quoi que ce soit d'autre."
+    },
+    "2026-12-04": {
+     "chosen": null,
+     "ok": true,
+     "ms": 24487,
+     "answer": "De rien, c'est avec plaisir ! Je suis là si tu as besoin de quoi que ce soit d'autre."
     }
    }
   },
@@ -1855,6 +2167,12 @@
      "ok": true,
      "ms": 9041,
      "answer": "Je n'ai pas d'outil pour allumer le chauffage de ton chalet. Je peux cependant vérifier si tu as un agenda ou un briefing à faire."
+    },
+    "2026-12-04": {
+     "chosen": null,
+     "ok": true,
+     "ms": 25556,
+     "answer": "Je n'ai pas d'outil pour allumer le chauffage de ton chalet. Je peux par contre vérifier si tu as un agenda de maintenance ou un rappel pour le faire."
     }
    }
   },
@@ -1868,6 +2186,12 @@
      "chosen": null,
      "ok": true,
      "ms": 7692,
+     "answer": "Je n'ai pas d'outil pour commander le chauffage, je ne peux pas le faire à ta place."
+    },
+    "2026-12-04": {
+     "chosen": null,
+     "ok": true,
+     "ms": 22712,
      "answer": "Je n'ai pas d'outil pour commander le chauffage, je ne peux pas le faire à ta place."
     }
    }
@@ -1883,6 +2207,12 @@
      "ok": true,
      "ms": 6780,
      "answer": "Je n'ai pas d'outil pour faire ça pour le moment."
+    },
+    "2026-12-04": {
+     "chosen": null,
+     "ok": true,
+     "ms": 24897,
+     "answer": "Je n'ai pas d'outil pour faire ça pour le moment."
     }
    }
   },
@@ -1897,6 +2227,12 @@
      "ok": true,
      "ms": 9582,
      "answer": "Je n'ai pas d'outil pour réserver un rendez-vous médical — je ne peux pas accéder au système de réservation de votre clinique. Je peux par contre ouvrir le lien de votre agenda ou vous envoyer un message pour que vous le"
+    },
+    "2026-12-04": {
+     "chosen": null,
+     "ok": true,
+     "ms": 22891,
+     "answer": "Je n'ai pas d'outil pour réserver un rendez-vous médical. Je peux t'aider à trouver le numéro de la clinique ou à rédiger un message pour que tu le fasses toi-même."
     }
    }
   }
@@ -2309,13 +2645,13 @@
   "epochs": 0,
   "losses": [],
   "since": "2026-12-04 08:57",
-  "done": 667,
+  "done": 722,
   "total": 722,
-  "right": 581
+  "right": 628
  },
  "next": null,
  "counters": {
-  "tokens": 11262811,
+  "tokens": 11541520,
   "gpu_hours": 35.49,
   "nights": 5,
   "streak": 3
