@@ -1,7 +1,7 @@
 {
  "schema": "matthew.vitrine/1",
  "name": "Matthew",
- "generated": "2026-12-04 09:51",
+ "generated": "2026-12-04 09:57",
  "champion": {
   "since": "2026-11-25",
   "base": "Qwen/Qwen3.5-4B",
@@ -1112,7 +1112,7 @@
   }
  ],
  "tokens": {
-  "matthew": 10001374,
+  "matthew": 10074956,
   "school": 831962
  },
  "showcase": [
@@ -1903,6 +1903,11 @@
  ],
  "changes": [
   {
+   "date": "2026-12-04",
+   "title": "Retrait du mot d'éveil (« Hey Matthew » / « Hey Matthew ») : faux réveils, inutile",
+   "area": "Interface"
+  },
+  {
    "date": "2026-12-03",
    "title": "Vérificateur de QR codes : qrscan/ (lecture, 25+ formats, sécurité, usage, 2D-Doc, génération) et outil qrcode",
    "area": "Système"
@@ -2296,11 +2301,6 @@
    "date": "2026-11-13",
    "title": "Matthew muet : /health dit l'état de la voix, le téléphone est prévenu après 5 min",
    "area": "Système"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "Dormance : sur Oracle, plus de session Gemini ouverte à vide",
-   "area": "Système"
   }
  ],
  "live": {
@@ -2309,13 +2309,13 @@
   "epochs": 0,
   "losses": [],
   "since": "2026-12-04 08:57",
-  "done": 517,
+  "done": 571,
   "total": 722,
-  "right": 455
+  "right": 503
  },
  "next": null,
  "counters": {
-  "tokens": 10001374,
+  "tokens": 10074956,
   "gpu_hours": 35.49,
   "nights": 5,
   "streak": 3
