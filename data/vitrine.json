@@ -1,7 +1,7 @@
 {
  "schema": "matthew.vitrine/1",
  "name": "Matthew",
- "generated": "2026-12-04 15:34",
+ "generated": "2026-12-04 15:40",
  "champion": {
   "since": "2026-11-25",
   "base": "Qwen/Qwen3.5-4B",
@@ -1179,7 +1179,7 @@
   }
  ],
  "tokens": {
-  "matthew": 12188863,
+  "matthew": 12197482,
   "school": 831962
  },
  "showcase": [
@@ -2307,6 +2307,11 @@
  "changes": [
   {
    "date": "2026-12-04",
+   "title": "Mode atelier, phases 2 à 4 : mémoire des lieux, reconnaissance, mondes 3D (Gaussian Splatting sur Kaggle), out",
+   "area": "Système"
+  },
+  {
+   "date": "2026-12-04",
    "title": "Caractère de Matthew : majordome-ingénieur pince-sans-rire, humour réglable (outil personality)",
    "area": "IA"
   },
@@ -2699,11 +2704,6 @@
    "date": "2026-11-13",
    "title": "nightshift.selftest 5 : attendre jusqu'à 15 s la mort du petit-fils (instable sous charge)",
    "area": "Fiabilité"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "Copilote de réunion : arrêt après 2 min de silence total (micro et son coupés)",
-   "area": "Voix"
   }
  ],
  "live": {
@@ -2712,13 +2712,13 @@
   "epochs": 0,
   "losses": [],
   "since": "2026-12-04 12:38",
-  "done": 249,
+  "done": 255,
   "total": 722,
-  "right": 212
+  "right": 218
  },
  "next": null,
  "counters": {
-  "tokens": 12188863,
+  "tokens": 12197482,
   "gpu_hours": 37.87,
   "nights": 6,
   "streak": 3
