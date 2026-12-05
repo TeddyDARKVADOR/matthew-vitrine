@@ -1,7 +1,7 @@
 {
  "schema": "matthew.vitrine/1",
  "name": "Matthew",
- "generated": "2026-12-05 13:50",
+ "generated": "2026-12-05 13:56",
  "champion": {
   "since": "2026-11-25",
   "base": "Qwen/Qwen3.5-4B",
@@ -1197,7 +1197,7 @@
   }
  ],
  "tokens": {
-  "matthew": 14666435,
+  "matthew": 14715576,
   "school": 831962
  },
  "showcase": [
@@ -3066,13 +3066,13 @@
   "epochs": 0,
   "losses": [],
   "since": "2026-12-04 12:38",
-  "done": 106,
+  "done": 141,
   "total": 722,
-  "right": 93
+  "right": 121
  },
  "next": null,
  "counters": {
-  "tokens": 14666435,
+  "tokens": 14715576,
   "gpu_hours": 37.87,
   "nights": 6,
   "streak": 3
